@@ -1,0 +1,1325 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="day">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Journey to Clear Eyes — What I Learned About Seeing Naturally</title>
+<link href="https://cdn.jsdelivr.net/fontsource/css/fredoka@latest/latin.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/fontsource/css/atkinson-hyperlegible@latest/latin.css" rel="stylesheet">
+<style>
+:root{
+  --fscale:1;
+  --bg:#f3f8f4; --bg2:#e7f0ea; --card:#ffffff;
+  --ink:#17332e; --ink72:rgba(23,51,46,.74); --ink55:rgba(23,51,46,.56);
+  --teal:#0e5e52; --teal-deep:#0a3f37; --teal-ink:#0d2b25;
+  --mint:#cfe6da; --mint-soft:#e3efe8;
+  --amber:#f2a93b; --amber-deep:#a86f14; --amber-soft:#fdf0da;
+  --coral:#e2604c;
+  --line:rgba(23,51,46,.15);
+  --dot:rgba(23,51,46,.07); --ring:rgba(14,94,82,.06);
+  --shadow:0 10px 30px rgba(23,51,46,.10);
+  --disp:'Fredoka',system-ui,sans-serif;
+  --body:'Atkinson Hyperlegible',system-ui,sans-serif;
+}
+html[data-theme="dusk"]{
+  --bg:#0f1a17; --bg2:#152420; --card:#1a2b25;
+  --ink:#e9f3ed; --ink72:rgba(233,243,237,.76); --ink55:rgba(233,243,237,.55);
+  --teal:#8fd0bc; --teal-deep:#bfe6d8; --teal-ink:#12241f;
+  --mint:#274a40; --mint-soft:#1d3830;
+  --amber:#f2a93b; --amber-deep:#f6c377; --amber-soft:#33290f;
+  --coral:#ff8d78;
+  --line:rgba(233,243,237,.16);
+  --dot:rgba(233,243,237,.06); --ring:rgba(143,208,188,.05);
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;font-size:calc(17px*var(--fscale))}
+body{font-family:var(--body);background:var(--bg);color:var(--ink);line-height:1.65;overflow-x:hidden;transition:background .4s,color .4s}
+body::before{content:"";position:fixed;inset:0;z-index:-2;pointer-events:none;
+  background-image:radial-gradient(var(--dot) 1.2px,transparent 1.2px);background-size:26px 26px}
+body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
+  background:
+   repeating-radial-gradient(circle at 88% -12%,transparent 0 52px,var(--ring) 52px 54px),
+   repeating-radial-gradient(circle at -10% 110%,transparent 0 64px,var(--ring) 64px 66px)}
+::selection{background:var(--amber);color:#17332e}
+img,svg{display:block;max-width:100%}
+a{color:inherit}
+button{font-family:inherit;cursor:pointer;color:inherit}
+section{scroll-margin-top:5.2rem}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:8px}
+.wrap{max-width:72rem;margin:0 auto;padding:0 1.4rem}
+.sec{padding:5.2rem 0}
+.kicker{font-family:var(--body);font-weight:700;font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;color:var(--amber-deep);display:flex;align-items:center;gap:.7rem;margin-bottom:.9rem}
+.kicker::before{content:"";width:2.1rem;height:3px;border-radius:3px;background:var(--amber)}
+h1,h2,h3,h4{font-family:var(--disp);line-height:1.08;letter-spacing:.01em}
+h2{font-weight:600;font-size:clamp(1.9rem,4.6vw,3rem);margin-bottom:.9rem}
+.lead{font-size:1.06rem;color:var(--ink72);max-width:44rem}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+.btn{display:inline-flex;align-items:center;gap:.55rem;font-family:var(--disp);font-weight:600;font-size:.95rem;text-decoration:none;padding:.85rem 1.5rem;border-radius:999px;border:2.5px solid var(--ink);transition:transform .18s,box-shadow .18s,background .25s,color .25s;box-shadow:0 4px 0 var(--ink)}
+.btn:hover{transform:translateY(-2px);box-shadow:0 6px 0 var(--ink)}
+.btn:active{transform:translateY(2px);box-shadow:0 1px 0 var(--ink)}
+.btn.solid{background:var(--amber);color:#17332e}
+.btn.ghost{background:var(--card);color:var(--ink)}
+#prog{position:fixed;top:0;left:0;height:4px;background:var(--amber);width:0;z-index:70}
+header{position:sticky;top:0;z-index:60;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:2px solid var(--line);transition:box-shadow .3s}
+header.sc{box-shadow:var(--shadow)}
+.navbar{display:flex;align-items:center;gap:.8rem;min-height:4.2rem;flex-wrap:wrap;padding:.4rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-family:var(--disp);font-weight:600;font-size:1rem;text-decoration:none;flex-shrink:0}
+.logo svg{width:1.7rem;height:1.7rem}
+.navlinks{display:flex;gap:.15rem;margin-left:auto;overflow-x:auto;scrollbar-width:none;max-width:100%}
+.navlinks::-webkit-scrollbar{display:none}
+.navlinks a{font-family:var(--disp);font-weight:500;font-size:.82rem;text-decoration:none;padding:.45rem .75rem;border-radius:999px;white-space:nowrap;transition:background .25s,color .25s}
+.navlinks a:hover{background:var(--mint-soft)}
+.navlinks a.active{background:var(--teal-ink);color:#e9f3ed}
+.ctrls{display:flex;align-items:center;gap:.4rem;flex-shrink:0}
+.cbtn{font-family:var(--disp);font-weight:600;font-size:.8rem;border:2px solid var(--line);background:var(--card);border-radius:999px;padding:.4rem .7rem;transition:transform .15s,border-color .2s,background .2s}
+.cbtn:hover{transform:translateY(-1px);border-color:var(--teal)}
+.cbtn.on{background:var(--mint-soft);border-color:var(--teal)}
+.listen-btn{background:var(--amber);border-color:var(--ink);color:#17332e;box-shadow:0 3px 0 var(--ink);display:inline-flex;gap:.4rem;align-items:center}
+.listen-btn.playing{background:var(--teal-ink);color:#e9f3ed}
+.hero{padding:4.2rem 0 4.8rem}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:3.2rem;align-items:center}
+.h-title{font-weight:600;font-size:clamp(2.5rem,6.6vw,4.4rem)}
+.h-title .soft{color:var(--teal)}
+.h-title .pop{position:relative;display:inline-block;color:var(--amber-deep)}
+.h-title .pop::after{content:"";position:absolute;left:-2%;bottom:.06em;width:104%;height:.28em;background:var(--amber);z-index:-1;border-radius:6px;transform:rotate(-1.2deg)}
+.hero .lead{margin:1.2rem 0 1.6rem}
+.cta-row{display:flex;gap:.9rem;flex-wrap:wrap}
+.stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:2.4rem}
+.stat{border-left:4px solid var(--amber);padding-left:.8rem}
+.stat b{font-family:var(--disp);font-weight:600;font-size:1.5rem;display:block;line-height:1.15}
+.stat small{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink55);font-weight:700}
+.chart-wrap{animation:floaty 7s ease-in-out infinite}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+.chart-card{background:var(--card);border:3px solid var(--ink);border-radius:22px;box-shadow:10px 12px 0 var(--mint);padding:1.4rem 1.5rem 1rem .9rem;transform:rotate(1.4deg);transition:transform .5s;position:relative}
+.chart-card:hover{transform:rotate(0)}
+.stamp{position:absolute;top:-1.1rem;right:-.7rem;background:var(--amber);border:2.5px solid var(--ink);border-radius:12px;padding:.45rem .7rem;font-family:var(--disp);font-weight:600;font-size:.62rem;letter-spacing:.12em;transform:rotate(5deg);box-shadow:3px 4px 0 var(--ink);color:#17332e}
+.chart-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:.7rem;padding:0 .3rem}
+.chart-tag{font-size:.66rem;letter-spacing:.22em;font-weight:700;color:var(--ink55)}
+.eye-badge{display:flex;align-items:center;gap:.45rem;font-size:.62rem;font-weight:700;letter-spacing:.1em;background:var(--mint-soft);padding:.3rem .6rem;border-radius:999px}
+.eye-badge svg{width:1.15rem;height:1.15rem}
+.eyeG{animation:blink 4.6s infinite;transform-origin:12px 12px}
+@keyframes blink{0%,93%,100%{transform:scaleY(1)}95.5%{transform:scaleY(.08)}98%{transform:scaleY(1)}}
+.crow{display:flex;align-items:baseline;gap:.8rem;padding:.42rem .2rem;border-bottom:2px dashed var(--line)}
+.crow:last-of-type{border-bottom:none}
+.crow i{font-style:normal;font-size:.62rem;font-weight:700;color:var(--ink55);width:1.7rem;flex-shrink:0}
+.crow span{font-family:var(--disp);font-weight:600;font-size:var(--s);letter-spacing:.16em;line-height:1.05;filter:blur(calc(var(--s)*.05));opacity:.85;transition:filter .5s,opacity .5s,letter-spacing .5s}
+.crow:hover span{filter:blur(0);opacity:1;letter-spacing:.22em}
+.crow.tiny span{font-family:var(--body);font-weight:700;font-size:.62rem;letter-spacing:.3em;filter:none;opacity:.7}
+.chart-hint{font-size:.72rem;font-weight:700;color:var(--amber-deep);margin-top:.7rem;padding-left:2.4rem}
+.mq{background:var(--amber);border-block:3px solid var(--ink);overflow:hidden}
+.mq-in{display:flex;white-space:nowrap;width:max-content;animation:mq 32s linear infinite}
+.mq:hover .mq-in{animation-play-state:paused}
+.mq-in span{font-family:var(--disp);font-weight:600;font-size:.92rem;letter-spacing:.14em;padding:.8rem 0;color:#17332e}
+.mq-in em{font-style:normal;padding:0 1.3rem;color:var(--teal-deep)}
+@keyframes mq{to{transform:translateX(-50%)}}
+.dark{background:var(--teal-ink);color:#e9f3ed;position:relative}
+.dark::before{content:"";position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(rgba(233,243,237,.06) 1.2px,transparent 1.2px);background-size:28px 28px}
+.dark .wrap{position:relative}
+.dark .kicker{color:var(--amber)}
+.dark .lead{color:rgba(233,243,237,.75)}
+.truth-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:3.4rem;align-items:center;margin-top:1.4rem}
+.bigstate{font-family:var(--disp);font-weight:600;font-size:clamp(1.5rem,3.2vw,2.2rem);line-height:1.25;margin-bottom:1.2rem}
+.bigstate em{font-style:normal;color:var(--amber)}
+.truth-txt p{color:rgba(233,243,237,.85);margin-bottom:1rem;font-size:1rem}
+.truth-txt b{color:#fff}
+.eyedemo{background:rgba(255,255,255,.05);border:2px solid rgba(233,243,237,.18);border-radius:24px;padding:1.6rem}
+.eyedemo h4{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--amber);margin-bottom:1rem;font-weight:600}
+#ballG,#focal{transition:transform .9s cubic-bezier(.3,.8,.3,1);transform-box:fill-box;transform-origin:center}
+#muscles{transition:opacity .5s,transform .9s;transform-box:fill-box;transform-origin:center;opacity:.55}
+.eyedemo.strained #ballG{transform:scale(1.16,.86)}
+.eyedemo.strained #focal{transform:translateX(-20px)}
+.eyedemo.strained #muscles{opacity:1;transform:scale(1.04)}
+.demo-cap{font-size:.92rem;color:rgba(233,243,237,.88);min-height:4.4rem;margin:1rem 0 .9rem}
+.demo-btn{font-family:var(--disp);font-weight:600;font-size:.85rem;background:var(--amber);color:#17332e;border:none;border-radius:999px;padding:.7rem 1.3rem;box-shadow:0 3px 0 rgba(0,0,0,.5);transition:transform .15s}
+.demo-btn:hover{transform:translateY(-2px)}
+.myths{margin-top:3.4rem}
+.myth{display:grid;grid-template-columns:1fr 1.3fr;gap:1.6rem;padding:1.4rem .9rem;border-top:2px solid rgba(233,243,237,.16);transition:background .3s;border-radius:14px}
+.myth:last-child{border-bottom:2px solid rgba(233,243,237,.16)}
+.myth:hover{background:rgba(255,255,255,.05)}
+.tag{font-family:var(--disp);font-weight:600;font-size:.62rem;letter-spacing:.18em;padding:.25rem .65rem;border-radius:8px;display:inline-block;margin-bottom:.55rem}
+.tag.m{background:rgba(255,141,120,.2);color:#ffab99}
+.tag.f{background:rgba(242,169,59,.22);color:var(--amber)}
+.myth .mt{font-family:var(--disp);font-weight:600;font-size:1.02rem;color:#fff;margin-bottom:.35rem}
+.myth p{font-size:.92rem;color:rgba(233,243,237,.85)}
+.notes{display:flex;gap:1.1rem;overflow-x:auto;scroll-snap-type:x mandatory;padding:2.6rem .2rem 1.1rem;scrollbar-width:thin}
+.note{background:#fdfaf3;color:#17332e;border-radius:18px;padding:1.4rem;min-width:17rem;max-width:19rem;flex-shrink:0;scroll-snap-align:start;border:2.5px solid #17332e;box-shadow:6px 7px 0 rgba(0,0,0,.35);transition:transform .3s}
+.note:hover{transform:translateY(-6px) rotate(-.6deg)}
+.note small{font-size:.62rem;letter-spacing:.2em;font-weight:700;color:var(--amber-deep)}
+.note h4{font-weight:600;font-size:1.1rem;margin:.4rem 0 .45rem}
+.note p{font-size:.85rem;color:rgba(23,51,46,.78)}
+.lchip{display:inline-flex;align-items:center;gap:.4rem;font-family:var(--disp);font-weight:600;font-size:.78rem;border:2px solid var(--line);background:var(--card);border-radius:999px;padding:.4rem .9rem;transition:transform .15s,background .2s,border-color .2s;margin-bottom:1rem}
+.lchip:hover{transform:translateY(-2px);background:var(--amber);border-color:var(--ink);color:#17332e}
+.dark .lchip{background:rgba(255,255,255,.07);border-color:rgba(233,243,237,.25);color:#e9f3ed}
+.dark .lchip:hover{background:var(--amber);color:#17332e;border-color:var(--amber)}
+.test-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.6rem;margin-top:2.2rem;align-items:start}
+.ti-list{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
+.ti{display:flex;gap:.8rem;align-items:flex-start;background:var(--card);border:2px solid var(--line);border-radius:16px;padding:.9rem 1rem;cursor:pointer;transition:border-color .25s,background .25s,transform .25s;font-size:.92rem;font-weight:700}
+.ti:hover{transform:translateY(-2px);border-color:var(--teal)}
+.ti input{display:none}
+.cb{width:1.4rem;height:1.4rem;border:2.5px solid var(--ink);border-radius:9px;flex-shrink:0;display:grid;place-items:center;transition:background .2s;margin-top:.1rem;background:var(--bg)}
+.cb::after{content:"✓";color:#fff;font-size:.85rem;font-weight:800;opacity:0;transform:scale(.4);transition:opacity .2s,transform .2s}
+.ti input:checked~.cb{background:var(--teal);border-color:var(--teal)}
+.ti input:checked~.cb::after{opacity:1;transform:scale(1)}
+.ti:has(input:checked){border-color:var(--teal);background:var(--mint-soft)}
+.scorecard{background:var(--teal-ink);color:#e9f3ed;border-radius:24px;padding:1.8rem;position:sticky;top:5.6rem;box-shadow:var(--shadow)}
+.scorecard h3{font-weight:600;font-size:1.25rem;margin-bottom:1.1rem}
+.meter{height:.9rem;background:rgba(255,255,255,.14);border-radius:999px;overflow:hidden;margin-bottom:.6rem}
+.meter i{display:block;height:100%;width:0%;background:linear-gradient(90deg,var(--mint),var(--amber));border-radius:999px;transition:width .5s cubic-bezier(.2,.8,.2,1)}
+.score-num{font-family:var(--disp);font-weight:600;font-size:2.3rem;color:var(--amber)}
+.score-num small{font-size:.72rem;color:rgba(233,243,237,.6);letter-spacing:.12em;font-weight:700}
+.verdict{font-size:.9rem;color:rgba(233,243,237,.88);margin:.9rem 0 1.1rem;min-height:4.2rem}
+.recs{display:flex;flex-wrap:wrap;gap:.5rem}
+.recs a{font-family:var(--disp);font-weight:600;font-size:.72rem;background:var(--amber);color:#17332e;padding:.42rem .8rem;border-radius:999px;text-decoration:none;transition:transform .15s}
+.recs a:hover{transform:translateY(-2px)}
+.recs .empty{font-size:.72rem;color:rgba(233,243,237,.5);font-weight:700}
+.steps{margin-top:2.4rem;display:flex;flex-direction:column;gap:1rem}
+.step{background:var(--card);border:2px solid var(--line);border-radius:20px;overflow:hidden;transition:border-color .3s,box-shadow .3s}
+.step.open{border-color:var(--teal);box-shadow:var(--shadow)}
+.acc-head{width:100%;display:flex;align-items:center;gap:1.1rem;padding:1.1rem 1.4rem;background:none;border:none;text-align:left}
+.step-num{font-family:var(--disp);font-weight:600;font-size:1.25rem;color:var(--teal);width:3.4rem;height:3.4rem;display:grid;place-items:center;background:var(--mint-soft);border-radius:16px;flex-shrink:0;transition:background .3s,color .3s}
+.step.open .step-num{background:var(--teal-ink);color:#fff}
+.step-tt{flex:1}
+.chips{display:flex;gap:.4rem;margin-bottom:.3rem;flex-wrap:wrap}
+.chips i{font-style:normal;font-size:.6rem;letter-spacing:.14em;font-weight:700;background:var(--amber-soft);color:var(--amber-deep);border:1.5px solid color-mix(in srgb,var(--amber) 45%,transparent);padding:.15rem .55rem;border-radius:999px}
+.step-tt h3{font-weight:600;font-size:clamp(1rem,2.2vw,1.25rem)}
+.step-x{font-family:var(--disp);font-weight:600;font-size:1.6rem;color:var(--amber-deep);transition:transform .4s;flex-shrink:0}
+.step.open .step-x{transform:rotate(45deg)}
+.acc-body{max-height:0;overflow:hidden;transition:max-height .55s cubic-bezier(.2,.8,.2,1)}
+.step-grid{display:grid;grid-template-columns:1.35fr .65fr;gap:1.8rem;padding:.2rem 1.4rem 1.6rem 5.9rem}
+.why{font-size:.95rem;color:var(--ink72);margin-bottom:1rem}
+.why b{color:var(--teal)}
+.how{list-style:none}
+.how li{position:relative;padding:0 0 .7rem 1.6rem;font-size:.93rem}
+.how li::before{content:"→";position:absolute;left:0;color:var(--amber-deep);font-weight:800}
+.how li b{color:var(--teal)}
+.tip{background:var(--amber-soft);border-left:5px solid var(--amber);padding:.9rem 1rem;border-radius:0 14px 14px 0;font-size:.85rem}
+.tip b{font-size:.62rem;letter-spacing:.18em;color:var(--amber-deep);display:block;margin-bottom:.3rem}
+.tools{display:grid;grid-template-columns:repeat(6,1fr);gap:1.2rem;margin-top:2.6rem}
+.tool{background:rgba(255,255,255,.05);border:2px solid rgba(233,243,237,.16);border-radius:24px;padding:1.6rem;transition:transform .3s,border-color .3s}
+.tool:hover{transform:translateY(-5px);border-color:rgba(242,169,59,.6)}
+.t6{grid-column:span 6}.t3{grid-column:span 3}.t2{grid-column:span 2}
+.tool-tag{font-size:.62rem;letter-spacing:.22em;color:var(--amber);font-weight:700}
+.tool h3{font-weight:600;font-size:1.3rem;margin:.45rem 0 .35rem;color:#fff}
+.tool>p{font-size:.85rem;color:rgba(233,243,237,.7);margin-bottom:1.2rem}
+.slider-row{display:grid;grid-template-columns:5rem 1fr 8rem;gap:.9rem;align-items:center;margin-bottom:.9rem}
+.slider-row label{font-size:.72rem;letter-spacing:.1em;font-weight:700;color:rgba(233,243,237,.8)}
+.slider-row output{font-size:.78rem;font-weight:700;color:var(--mint);text-align:right}
+input[type=range]{width:100%;accent-color:var(--amber);height:1.5rem}
+.calc-out{display:grid;grid-template-columns:1fr 1fr;gap:.9rem;margin-top:1.2rem;border-top:2px dashed rgba(233,243,237,.2);padding-top:1.2rem}
+.co{background:rgba(255,255,255,.06);border-radius:16px;padding:.9rem 1rem}
+.co small{font-size:.6rem;letter-spacing:.18em;color:rgba(233,243,237,.55);display:block;margin-bottom:.35rem;font-weight:700}
+.co b{font-family:var(--disp);font-weight:600;font-size:1.7rem;color:var(--amber)}
+.co span{font-size:.75rem;color:rgba(233,243,237,.7);display:block;margin-top:.2rem}
+.calc-note{font-size:.82rem;color:var(--mint);margin-top:1rem;padding:.8rem .9rem;background:rgba(207,230,218,.1);border-radius:12px;border-left:4px solid var(--mint)}
+.ringbox{display:flex;gap:1.4rem;align-items:center;flex-wrap:wrap}
+.ring{position:relative;width:10.5rem;height:10.5rem;flex-shrink:0}
+.ring svg{transform:rotate(-90deg)}
+.ring .mid{position:absolute;inset:0;display:grid;place-items:center;text-align:center}
+.ring .mid b{font-family:var(--disp);font-weight:600;font-size:1.8rem;color:#fff;display:block}
+.ring .mid small{font-size:.58rem;letter-spacing:.16em;color:rgba(233,243,237,.55);font-weight:700}
+.presets{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1rem}
+.presets button{font-family:var(--disp);font-weight:600;font-size:.72rem;background:transparent;color:#e9f3ed;border:2px solid rgba(233,243,237,.3);border-radius:10px;padding:.5rem .8rem;transition:background .2s,color .2s,border-color .2s}
+.presets button:hover,.presets button.on{background:var(--amber);color:#17332e;border-color:var(--amber)}
+.tbtns{display:flex;gap:.6rem;flex-wrap:wrap}
+.tbtn{font-family:var(--disp);font-weight:600;font-size:.8rem;border:none;border-radius:12px;padding:.75rem 1.2rem;transition:transform .15s,background .2s}
+.tbtn.go{background:var(--amber);color:#17332e;box-shadow:0 3px 0 rgba(0,0,0,.5)}
+.tbtn.go:hover{transform:translateY(-2px)}
+.tbtn.alt{background:rgba(255,255,255,.12);color:#e9f3ed}
+.tbtn.alt:hover{background:rgba(255,255,255,.22)}
+.guide-msg{font-size:.82rem;color:var(--mint);margin-top:1rem;min-height:2.6rem;font-style:italic}
+.blinkzone{display:flex;flex-direction:column;align-items:center;gap:1rem}
+.tapbtn{width:9rem;height:9rem;border-radius:50%;background:var(--amber);border:3px solid rgba(23,51,46,.5);font-family:var(--disp);font-weight:600;font-size:1.1rem;color:#17332e;transition:transform .08s,box-shadow .2s}
+.tapbtn:active{transform:scale(.92)}
+.tapbtn.hot{box-shadow:0 0 0 12px rgba(242,169,59,.18)}
+.blink-count{font-family:var(--disp);font-weight:600;font-size:2.6rem;color:#fff;line-height:1}
+.blink-count small{font-size:.6rem;letter-spacing:.18em;color:rgba(233,243,237,.55);display:block;margin-top:.3rem;font-weight:700}
+.blink-bar{width:100%;height:.55rem;background:rgba(255,255,255,.14);border-radius:99px;overflow:hidden}
+.blink-bar i{display:block;height:100%;width:100%;background:var(--mint);border-radius:99px;transition:width .1s linear}
+.blink-verdict{font-size:.82rem;color:var(--mint);min-height:2.4rem;text-align:center}
+.orbwrap{display:flex;flex-direction:column;align-items:center;gap:1.1rem}
+.orb{width:9rem;height:9rem;border-radius:50%;background:radial-gradient(circle at 34% 30%,#eaf6ee,#7fc8b4 55%,#0e5e52);box-shadow:0 0 46px rgba(127,200,180,.4);transform:scale(1)}
+.bphase{font-size:.75rem;letter-spacing:.22em;text-transform:uppercase;color:var(--amber);min-height:1.2rem;font-weight:700}
+.bcount{font-family:var(--disp);font-weight:600;font-size:2rem;color:#fff;min-height:2.4rem}
+.tl{margin-top:2.6rem;position:relative;padding-left:2.4rem;max-width:48rem}
+.tl::before{content:"";position:absolute;left:.55rem;top:.5rem;bottom:.5rem;width:4px;border-radius:4px;background:linear-gradient(var(--amber),var(--teal))}
+.tli{position:relative;padding-bottom:1.9rem}
+.tli::before{content:"";position:absolute;left:-2.25rem;top:.35rem;width:1.05rem;height:1.05rem;border-radius:50%;background:var(--amber);border:4px solid var(--bg);box-shadow:0 0 0 2px var(--amber)}
+.tli time{font-family:var(--disp);font-weight:600;font-size:.72rem;letter-spacing:.14em;background:var(--teal-ink);color:#e9f3ed;padding:.28rem .7rem;border-radius:8px}
+.tli h4{font-weight:600;font-size:1.1rem;margin:.6rem 0 .25rem}
+.tli p{font-size:.9rem;color:var(--ink72);max-width:38rem}
+#glasses{background:var(--amber);border-block:3px solid var(--ink);color:#17332e}
+#glasses .kicker{color:#0a3f37}
+#glasses .kicker::before{background:#0a3f37}
+#glasses .lead{color:rgba(23,51,46,.8)}
+.gl-grid{display:grid;grid-template-columns:1fr 1fr;gap:3.2rem;margin-top:2.6rem;align-items:start}
+.ladder{display:flex;flex-direction:column;gap:.6rem}
+.rung{display:flex;align-items:center;gap:1.1rem;background:rgba(255,255,255,.65);border:2.5px solid var(--ink);border-radius:16px;padding:.85rem 1.2rem;transition:transform .25s,background .25s}
+.rung:hover{transform:translateX(8px);background:rgba(255,255,255,.9)}
+.rung b{font-family:var(--disp);font-weight:600;font-size:1.25rem;min-width:5.2rem}
+.rung span{font-size:.85rem;font-weight:700}
+.rung.free{background:var(--teal-ink);color:#e9f3ed;border-color:var(--teal-ink)}
+.rung.free b{color:var(--amber)}
+.ladder .down{font-size:.68rem;letter-spacing:.12em;padding-left:2.1rem;font-weight:700;color:#0a3f37}
+.rules{list-style:none;display:flex;flex-direction:column;gap:.75rem}
+.rules li{display:flex;gap:.8rem;font-size:.9rem;font-weight:700;background:rgba(255,255,255,.55);border:2px solid rgba(23,51,46,.4);border-radius:14px;padding:.8rem 1rem;transition:background .25s}
+.rules li:hover{background:rgba(255,255,255,.85)}
+.rules .ok{color:#0a3f37;font-weight:800}.rules .no{color:var(--coral);font-weight:800}
+.fuel-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem;margin-top:2.6rem}
+.fcard{background:var(--card);border:2px solid var(--line);border-radius:24px;padding:1.8rem;transition:transform .3s,box-shadow .3s}
+.fcard:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.fcard h3{font-weight:600;font-size:1.4rem;margin-bottom:.3rem}
+.fcard .sub{font-size:.66rem;letter-spacing:.2em;color:var(--amber-deep);font-weight:700;text-transform:uppercase}
+.fcard ul{list-style:none;margin-top:1.1rem}
+.fcard li{padding:.5rem 0 .5rem 1.8rem;position:relative;font-size:.92rem;border-bottom:2px dashed var(--line)}
+.fcard li:last-child{border:none}
+.fcard li::before{position:absolute;left:.1rem;font-weight:800}
+.eat li::before{content:"＋";color:var(--teal)}
+.avoid li::before{content:"－";color:var(--coral)}
+.fcard li b{color:var(--teal)}
+.smoothie{background:var(--mint-soft);border:2px dashed var(--teal);border-radius:16px;padding:.9rem 1rem;font-size:.85rem;margin-top:1rem}
+.smoothie b{font-size:.62rem;letter-spacing:.16em;color:var(--teal);display:block;margin-bottom:.25rem}
+.lvls{display:flex;flex-direction:column;gap:.75rem;margin-top:1.1rem}
+.lvl{display:flex;gap:1rem;border:2px solid var(--line);border-radius:16px;padding:.85rem 1rem;transition:border-color .25s,background .25s}
+.lvl:hover{border-color:var(--amber);background:var(--amber-soft)}
+.lvl b{font-family:var(--disp);font-weight:600;font-size:.9rem;background:var(--amber);color:#17332e;border-radius:10px;width:2.7rem;height:2.7rem;display:grid;place-items:center;flex-shrink:0}
+.lvl h5{font-family:var(--disp);font-weight:600;font-size:.95rem;margin-bottom:.15rem}
+.lvl p{font-size:.82rem;color:var(--ink72)}
+.sunfact{display:flex;gap:.9rem;margin-top:1rem}
+.sf{flex:1;background:var(--teal-ink);color:#e9f3ed;border-radius:16px;padding:.9rem 1rem}
+.sf b{font-family:var(--disp);font-weight:600;font-size:1.3rem;color:var(--amber);display:block}
+.sf small{font-size:.72rem;color:rgba(233,243,237,.78);line-height:1.45;display:block;margin-top:.2rem}
+.trk-card{background:var(--card);border:2.5px solid var(--ink);border-radius:26px;padding:2rem;margin-top:2.6rem;box-shadow:8px 10px 0 var(--mint)}
+.trk-form{display:grid;grid-template-columns:1.1fr .8fr .8fr 1.5fr auto;gap:.8rem;align-items:end}
+.trk-form label{font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink55);display:block;margin-bottom:.35rem;font-weight:700}
+.trk-form input{width:100%;border:2px solid var(--line);border-radius:12px;padding:.7rem .8rem;font-family:var(--body);font-weight:700;font-size:.85rem;background:var(--bg);color:var(--ink);transition:border-color .2s}
+.trk-form input:focus{outline:none;border-color:var(--teal)}
+.trk-add{background:var(--teal-ink);color:#e9f3ed;border:none;border-radius:12px;padding:.85rem 1.3rem;font-family:var(--disp);font-weight:600;font-size:.82rem;transition:transform .15s}
+.trk-add:hover{transform:translateY(-2px)}
+.trk-stats{display:flex;gap:.9rem;flex-wrap:wrap;margin:1.6rem 0}
+.tstat{background:var(--bg);border:2px solid var(--line);border-radius:14px;padding:.7rem 1.1rem}
+.tstat small{font-size:.58rem;letter-spacing:.16em;color:var(--ink55);display:block;font-weight:700}
+.tstat b{font-family:var(--disp);font-weight:600;font-size:1.15rem;color:var(--teal)}
+.tstat .up{color:var(--teal);font-size:.72rem;font-weight:700}
+.sparks{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;margin-bottom:1.5rem}
+.spark{background:var(--bg);border:2px solid var(--line);border-radius:16px;padding:1rem}
+.spark h5{font-size:.62rem;letter-spacing:.18em;color:var(--ink55);margin-bottom:.6rem;font-weight:700}
+.entries{display:flex;flex-direction:column;gap:.5rem;max-height:17rem;overflow-y:auto}
+.ent{display:grid;grid-template-columns:7rem 1fr 1fr auto;gap:.9rem;align-items:center;background:var(--bg);border:2px solid var(--line);border-radius:12px;padding:.6rem 1rem;font-size:.78rem;font-weight:700}
+.ent .del{background:none;border:none;color:var(--coral);font-size:1rem;transition:transform .2s}
+.ent .del:hover{transform:scale(1.3)}
+.trk-empty{font-size:.8rem;color:var(--ink55);padding:1.1rem;text-align:center;border:2px dashed var(--line);border-radius:14px;font-weight:700}
+.trk-clear{background:none;border:none;font-size:.66rem;letter-spacing:.12em;color:var(--coral);text-transform:uppercase;margin-top:1rem;text-decoration:underline;font-weight:700}
+.faq{max-width:52rem;margin:2.4rem auto 0;display:flex;flex-direction:column;gap:.8rem}
+.qa{background:var(--card);border:2px solid var(--line);border-radius:18px;overflow:hidden;transition:border-color .3s}
+.qa.open{border-color:var(--amber)}
+.qa-head{width:100%;display:flex;align-items:center;gap:1rem;padding:1.1rem 1.4rem;background:none;border:none;text-align:left;font-family:var(--disp);font-weight:600;font-size:1.02rem}
+.qa-head .step-x{margin-left:auto}
+.qa .acc-body p{padding:0 1.4rem 1.2rem;font-size:.92rem;color:var(--ink72)}
+.qa .acc-body b{color:var(--teal)}
+footer{background:var(--teal-ink);color:#e9f3ed;padding:4.6rem 0 2.4rem;border-top:3px solid var(--ink)}
+.foot-big{font-family:var(--disp);font-weight:600;font-size:clamp(2rem,5.5vw,3.8rem);line-height:1.05;margin-bottom:1.8rem}
+.foot-big em{font-style:normal;color:var(--amber)}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:3rem;padding-bottom:2.6rem;border-bottom:2px solid rgba(233,243,237,.15)}
+.foot-grid p{font-size:.82rem;color:rgba(233,243,237,.68);max-width:36rem}
+.foot-nav{display:flex;flex-wrap:wrap;gap:.5rem 1.2rem;align-content:flex-start}
+.foot-nav a{font-family:var(--disp);font-weight:500;font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;color:rgba(233,243,237,.75);transition:color .2s}
+.foot-nav a:hover{color:var(--amber)}
+.foot-bottom{display:flex;justify-content:space-between;gap:1.2rem;flex-wrap:wrap;padding-top:1.6rem;font-size:.66rem;letter-spacing:.1em;color:rgba(233,243,237,.5);font-weight:700}
+.player{position:fixed;left:0;right:0;bottom:0;z-index:80;background:var(--teal-ink);color:#e9f3ed;border-top:3px solid var(--amber);transform:translateY(110%);transition:transform .5s cubic-bezier(.2,.8,.2,1);box-shadow:0 -12px 40px rgba(0,0,0,.35)}
+.player.show{transform:translateY(0)}
+body.player-open{padding-bottom:6.4rem}
+.pl-inner{max-width:72rem;margin:0 auto;padding:.8rem 1.4rem;display:flex;align-items:center;gap:.9rem;flex-wrap:wrap}
+.pl-btn{background:rgba(255,255,255,.1);border:2px solid rgba(233,243,237,.25);color:#e9f3ed;border-radius:50%;width:2.6rem;height:2.6rem;display:grid;place-items:center;font-size:.9rem;transition:background .2s,transform .15s;flex-shrink:0}
+.pl-btn:hover{background:rgba(255,255,255,.22);transform:translateY(-2px)}
+.pl-play{background:var(--amber);color:#17332e;border-color:var(--amber);width:3.2rem;height:3.2rem;font-size:1.1rem}
+.pl-play:hover{background:#f7bb58}
+.pl-info{flex:1;min-width:11rem}
+.pl-title{font-family:var(--disp);font-weight:600;font-size:.98rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pl-meta{display:flex;align-items:center;gap:.8rem;font-size:.68rem;color:rgba(233,243,237,.65);font-weight:700;letter-spacing:.08em;flex-wrap:wrap}
+.pl-rate{display:flex;gap:.3rem}
+.pl-rate button{font-family:var(--disp);font-weight:600;font-size:.62rem;background:transparent;border:1.5px solid rgba(233,243,237,.3);color:#e9f3ed;border-radius:8px;padding:.18rem .5rem;transition:background .2s,color .2s}
+.pl-rate button.on{background:var(--amber);color:#17332e;border-color:var(--amber)}
+.pl-follow{display:flex;align-items:center;gap:.4rem;font-size:.7rem;font-weight:700;cursor:pointer;flex-shrink:0}
+.pl-follow input{accent-color:var(--amber);width:1rem;height:1rem}
+#plVoice{background:rgba(255,255,255,.1);color:#e9f3ed;border:2px solid rgba(233,243,237,.25);border-radius:10px;padding:.4rem .5rem;font-size:.7rem;font-weight:700;max-width:10rem;flex-shrink:0}
+#plVoice option{color:#17332e}
+.pl-progress{height:5px;background:rgba(255,255,255,.12)}
+.pl-progress i{display:block;height:100%;width:0%;background:var(--amber);transition:width .4s}
+.pl-fab{position:fixed;right:1.2rem;bottom:1.2rem;z-index:79;width:3.6rem;height:3.6rem;border-radius:50%;background:var(--amber);color:#17332e;border:3px solid var(--ink);font-size:1.15rem;box-shadow:0 5px 0 var(--ink);display:none;place-items:center;transition:transform .15s}
+.pl-fab:hover{transform:translateY(-2px)}
+.player.min~.pl-fab{display:grid}
+.blink-bubble{position:fixed;right:1.2rem;bottom:7.4rem;z-index:78;background:var(--card);color:var(--ink);border:2.5px solid var(--ink);border-radius:999px;padding:.7rem 1.2rem;font-family:var(--disp);font-weight:600;font-size:.9rem;box-shadow:0 4px 0 var(--ink);opacity:0;transform:translateY(14px) scale(.9);pointer-events:none;transition:opacity .4s,transform .4s}
+.blink-bubble.show{opacity:1;transform:translateY(0) scale(1)}
+@media(max-width:64rem){
+  .hero-grid,.truth-grid,.test-grid,.gl-grid,.fuel-grid{grid-template-columns:1fr}
+  .chart-wrap{max-width:32rem;margin:1.4rem auto 0}
+  .tools{grid-template-columns:1fr}
+  .t6,.t3,.t2{grid-column:span 1}
+  .step-grid{grid-template-columns:1fr;padding-left:1.4rem}
+  .scorecard{position:static}
+  .trk-form{grid-template-columns:1fr 1fr}
+  .trk-add{grid-column:span 2}
+  .sparks{grid-template-columns:1fr}
+  .myth{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+}
+@media(max-width:40rem){
+  .ti-list{grid-template-columns:1fr}
+  .ent{grid-template-columns:1fr 1fr}
+  .navlinks{order:3;width:100%}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.001s!important;transition-duration:.001s!important}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+<div id="prog"></div>
+
+<header id="hdr">
+  <div class="wrap navbar">
+    <a class="logo" href="#top">
+      <svg viewBox="0 0 24 24" fill="none"><path d="M2 12 Q12 3 22 12 Q12 21 2 12 Z" fill="var(--mint)" stroke="var(--ink)" stroke-width="1.6"/><circle cx="12" cy="12" r="4.2" fill="var(--teal-ink)"/><circle cx="12" cy="12" r="1.9" fill="var(--ink)"/><circle cx="13.4" cy="10.6" r=".9" fill="#fff"/></svg>
+      My Clear Eyes Journey
+    </a>
+    <nav class="navlinks" aria-label="Sections">
+      <a href="#truth">What I Learned</a><a href="#test">Check Yourself</a><a href="#method">My Method</a><a href="#toolkit">My Tools</a><a href="#routine">Daily Routine</a><a href="#glasses">Glasses</a><a href="#fuel">Fuel &amp; Light</a><a href="#tracker">Tracker</a><a href="#faq">FAQ</a>
+    </nav>
+    <div class="ctrls">
+      <button type="button" class="cbtn" id="fsDown" title="Smaller text" aria-label="Smaller text">A−</button>
+      <button type="button" class="cbtn" id="fsUp" title="Larger text" aria-label="Larger text">A+</button>
+      <button type="button" class="cbtn" id="blinkTgl" title="Blink reminders" aria-label="Toggle blink reminders">👁</button>
+      <button type="button" class="cbtn" id="themeTgl" title="Comfort theme" aria-label="Toggle comfort theme">🌙</button>
+      <button type="button" class="cbtn listen-btn" id="listenBtn">🎧 Listen</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="kicker rv">Everything on this page is what I personally learned and practice every day</p>
+      <h1 class="h-title rv" data-d="1">My eyes were<br>never <span class="soft">weak</span>.<br>They were just <span class="pop">tired</span>.</h1>
+      <p class="lead rv" data-d="2">I used to think blurry distance vision was something I was stuck with forever. Then I discovered that it's mostly a habit of tension — and habits can be unlearned. This is everything I learned, in my own words. Read it, or press <b>Listen</b> and let me walk you through it with your eyes closed.</p>
+      <div class="cta-row rv" data-d="3">
+        <button type="button" class="btn solid" id="heroListen">🎧 Listen to my guide</button>
+        <a class="btn ghost" href="#method">Read what I do ↓</a>
+      </div>
+      <div class="stats rv" data-d="4">
+        <div class="stat"><b><span class="cnt" data-to="10">0</span></b><small>things I practice</small></div>
+        <div class="stat"><b><span class="cnt" data-to="15">0</span></b><small>audio chapters</small></div>
+        <div class="stat"><b>≈<span class="cnt" data-to="10">0</span></b><small>min a day</small></div>
+        <div class="stat"><b>20/20</b><small>the goal</small></div>
+      </div>
+    </div>
+    <div class="chart-wrap rv" data-d="2">
+      <div class="chart-card">
+        <div class="stamp">MY DAILY<br>PRACTICE CHART</div>
+        <div class="chart-top">
+          <span class="chart-tag">SNELLEN · MODIFIED</span>
+          <span class="eye-badge"><svg viewBox="0 0 24 24"><g class="eyeG"><path d="M2 12 Q12 4 22 12 Q12 20 2 12 Z" fill="#fff" stroke="#17332e" stroke-width="1.5"/><circle cx="12" cy="12" r="3.6" fill="#0e5e52"/><circle cx="12" cy="12" r="1.6" fill="#17332e"/></g></svg>RELAX TO FOCUS</span>
+        </div>
+        <div class="crow" style="--s:4.8rem"><i>200</i><span>E</span></div>
+        <div class="crow" style="--s:3.4rem"><i>100</i><span>F P</span></div>
+        <div class="crow" style="--s:2.3rem"><i>50</i><span>T O Z</span></div>
+        <div class="crow" style="--s:1.6rem"><i>25</i><span>L P E D</span></div>
+        <div class="crow" style="--s:1.1rem"><i>15</i><span>P E C F D</span></div>
+        <div class="crow tiny"><i>5</i><span>BLINK · SHIFT · SWING · RECEIVE LIGHT</span></div>
+        <p class="chart-hint">↑ hover a row — letters focus when they relax. Just like your eyes.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="mq" aria-hidden="true">
+  <div class="mq-in">
+    <span>BLINK OFTEN<em>◉</em>RECEIVE LIGHT<em>◉</em>OPEN YOUR PERIPHERY<em>◉</em>ENJOY SMALL DETAILS<em>◉</em>LET THE WORLD SWING<em>◉</em>ACCEPT THE BLUR<em>◉</em>REST YOUR EYES<em>◉</em>GET OUTSIDE<em>◉</em></span>
+    <span>BLINK OFTEN<em>◉</em>RECEIVE LIGHT<em>◉</em>OPEN YOUR PERIPHERY<em>◉</em>ENJOY SMALL DETAILS<em>◉</em>LET THE WORLD SWING<em>◉</em>ACCEPT THE BLUR<em>◉</em>REST YOUR EYES<em>◉</em>GET OUTSIDE<em>◉</em></span>
+  </div>
+</div>
+
+<section class="sec dark" id="truth">
+  <div class="wrap">
+    <p class="kicker rv">Part 1 · The biggest thing I learned</p>
+    <h2 class="rv" data-d="1">Blur is a <em style="font-style:normal;color:var(--amber)">message</em>, not a sentence.</h2>
+    <button type="button" class="lchip rv" data-d="1" data-ch="1">🔊 Listen to this part</button>
+    <div class="truth-grid">
+      <div class="truth-txt rv" data-d="2">
+        <p class="bigstate">I grew up believing my eyeballs had "grown too long" and nothing could be done. What I found out is very different: the shape of the eye changes with <em>muscle tension</em> — and tension can be released.</p>
+        <p>Think of your eyeball like a soft rubber ball. Six small muscles wrap around it, and when they stay tight, they gently squeeze it longer. Just <b>one extra millimetre of length equals roughly 2–3 dioptres of nearsightedness</b>. That's a muscle habit, not a life sentence.</p>
+        <p>The proof that convinced me: my own vision <b>fluctuates</b>. Better in the morning, outdoors, after rest — worse when I'm tired or stressed. A truly "fixed" eyeball couldn't do that.</p>
+        <p>So everything I do now rests on one simple idea: <b>blur comes from strain, and strain can be let go. When the eyes relax, clarity returns on its own.</b></p>
+      </div>
+      <div class="eyedemo rv" data-d="3" id="eyedemo">
+        <h4>Interactive · see what I mean</h4>
+        <svg viewBox="0 0 320 210" role="img" aria-label="Diagram of a relaxed and strained eyeball">
+          <g id="muscles" stroke="#f2a93b" stroke-width="7" fill="none" stroke-linecap="round">
+            <path d="M96 42 Q160 18 224 42"/><path d="M96 168 Q160 192 224 168"/>
+          </g>
+          <g id="ballG">
+            <ellipse cx="160" cy="105" rx="72" ry="72" fill="#e9f3ed" stroke="#cfe6da" stroke-width="2.5"/>
+            <path d="M98 52 Q84 105 98 158" stroke="#f2a93b" stroke-width="2" stroke-dasharray="5 5" fill="none"/>
+            <circle cx="230" cy="105" r="24" fill="#cfe6da"/><circle cx="238" cy="105" r="9" fill="#17332e"/>
+            <path d="M90 105 q-22 2 -30 18" stroke="#cfe6da" stroke-width="6" fill="none" stroke-linecap="round"/>
+          </g>
+          <circle id="focal" cx="98" cy="105" r="5" fill="#ff8d78"/>
+          <g stroke="#7fc8b4" stroke-width="2" opacity=".7"><line x1="300" y1="70" x2="244" y2="92"/><line x1="300" y1="140" x2="244" y2="118"/></g>
+        </svg>
+        <p class="demo-cap" id="democap"><b>Relaxed eye:</b> round, so light lands exactly on the retina (dashed line). Distance vision is clear and effortless.</p>
+        <button type="button" class="demo-btn" id="demobtn">Show me the strained eye →</button>
+      </div>
+    </div>
+
+    <div class="myths">
+      <div class="myth rv"><div><span class="tag m">WHAT I USED TO BELIEVE</span><p class="mt">"Nearsightedness is inherited — my parents wear glasses, so I have to."</p></div><div><span class="tag f">WHAT I FOUND OUT</span><p>In one Alaskan community, grandparents had almost no myopia, while their first schooled generation showed over 50% — in a single generation. Genes don't change that fast. Indoor life, close work and schooling do.</p></div></div>
+      <div class="myth rv"><div><span class="tag m">WHAT I USED TO BELIEVE</span><p class="mt">"Glasses fix your vision."</p></div><div><span class="tag f">WHAT I FOUND OUT</span><p>Glasses compensate for the squeeze — they never release it. They freeze the focal distance and teach the brain the strain is "correct." Every year, a slightly stronger pair. That's the cycle I decided to break.</p></div></div>
+      <div class="myth rv"><div><span class="tag m">WHAT I USED TO BELIEVE</span><p class="mt">"Vision can only get worse with age."</p></div><div><span class="tag f">WHAT I FOUND OUT</span><p>People who learn to release eye strain regularly report big improvements — some within weeks, from not seeing the chart at all to reading most of it. Vision responds to relaxation at any age.</p></div></div>
+    </div>
+
+    <div class="notes">
+      <div class="note rv"><small>WHAT I NOTICED</small><h4>Mornings are clearer</h4><p>After a good night's sleep my distance vision is noticeably better. That was my first clue that blur isn't fixed — it's a state my eyes are in.</p></div>
+      <div class="note rv" data-d="1"><small>WHAT I NOTICED</small><h4>Outdoors changes everything</h4><p>After a long walk outside, signs I couldn't read before suddenly become readable. Sunlight and distance viewing relax my eyes like nothing else.</p></div>
+      <div class="note rv" data-d="2"><small>WHAT I NOTICED</small><h4>Stress blurs me</h4><p>On tense days my vision drops. When I calm down and breathe, it comes back. My eyes and my mind are clearly connected.</p></div>
+      <div class="note rv" data-d="3"><small>WHAT I NOTICED</small><h4>Staring makes it worse</h4><p>Whenever I freeze my gaze and "try hard" to see, everything blurs more. When I blink and let the image come to me, it clears.</p></div>
+      <div class="note rv" data-d="4"><small>WHAT I NOTICED</small><h4>Small wins add up</h4><p>Each week my far point (the distance where print starts blurring) grows a little. Centimetre by centimetre, clarity is coming back.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="test">
+  <div class="wrap">
+    <p class="kicker rv">Part 2 · Know your own habits</p>
+    <h2 class="rv" data-d="1">Check which strain habits are yours</h2>
+    <p class="lead rv" data-d="2">Blur is fed by little habits we don't even feel anymore. These are the ones I caught in myself. Tick what sounds like you — your score builds a personal plan.</p>
+    <button type="button" class="lchip rv" data-d="2" data-ch="2">🔊 Listen to this part</button>
+    <div class="test-grid">
+      <div class="ti-list rv" data-d="2" id="tilist">
+        <label class="ti"><input type="checkbox" data-rec="s3" data-lb="Blink step"><span class="cb"></span><span>I stare at screens and forget to blink</span></label>
+        <label class="ti"><input type="checkbox" data-rec="s4" data-lb="Central clarity"><span class="cb"></span><span>I squint to read signs or the board</span></label>
+        <label class="ti"><input type="checkbox" data-rec="s7" data-lb="Body step"><span class="cb"></span><span>My neck cranes forward at the computer</span></label>
+        <label class="ti"><input type="checkbox" data-rec="s7" data-lb="Body step"><span class="cb"></span><span>I tilt or turn my head to see better</span></label>
+        <label class="ti"><input type="checkbox" data-rec="s9" data-lb="Glasses step"><span class="cb"></span><span>My glasses are on from morning to night</span></label>
+        <label class="ti"><input type="checkbox" data-rec="s8" data-lb="Sunlight step"><span class="cb"></span><span>Most of my day happens indoors</span></label>
+        <label class="ti"><input type="checkbox" data-rec="s3" data-lb="Blink step"><span class="cb"></span><span>My eyes feel dry, hot or tired by evening</span></label>
+        <label class="ti"><input type="checkbox" data-rec="s2" data-lb="Rest step"><span class="cb"></span><span>I push through eye fatigue instead of resting</span></label>
+        <label class="ti"><input type="checkbox" data-rec="s7" data-lb="Body step"><span class="cb"></span><span>I sleep with a light on or a screen nearby</span></label>
+        <label class="ti"><input type="checkbox" data-rec="s6" data-lb="Mind step"><span class="cb"></span><span>I worry my vision will keep getting worse</span></label>
+      </div>
+      <div class="scorecard rv" data-d="3">
+        <h3>Your strain score</h3>
+        <div class="meter"><i id="meterfill"></i></div>
+        <div class="score-num"><span id="scorenum">0</span><small> / 10 FLAGS</small></div>
+        <p class="verdict" id="verdict">Tick the habits above — your verdict and priority steps appear here.</p>
+        <div class="recs" id="recs"><span class="empty">→ your priority steps will appear here</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="method" style="background:var(--bg2)">
+  <div class="wrap">
+    <p class="kicker rv">Part 3 · What I actually do</p>
+    <h2 class="rv" data-d="1">My 10 gentle practices</h2>
+    <p class="lead rv" data-d="2">Tap any practice to open it. Everything here is small, natural and strain-free — no eye exercises, no forcing. This is simply how I use my eyes now.</p>
+    <button type="button" class="lchip rv" data-d="2" data-ch="3">🔊 Listen from practice 1</button>
+
+    <div class="steps">
+      <article class="step acc rv" id="s0">
+        <button type="button" class="acc-head" aria-expanded="false"><span class="step-num">00</span><span class="step-tt"><span class="chips"><i>5 MIN</i><i>ONCE, THEN WEEKLY</i></span><h3>Know your starting point</h3></span><span class="step-x">+</span></button>
+        <div class="acc-body"><div class="step-grid"><div>
+          <p class="why"><b>Why I do this:</b> you can't watch yourself improve if you don't measure. Blur is data, not a verdict.</p>
+          <ul class="how">
+            <li><b>Far point:</b> hold small print and move it away until it <i>just</i> starts to blur. Measure that distance in cm, for each eye separately.</li>
+            <li><b>Convert it:</b> 100 ÷ cm = your dioptres. (25 cm → −4.00 D.) My calculator in the Toolkit does this for you.</li>
+            <li><b>Acuity:</b> note your distance from a letter chart + the lowest line you can read easily.</li>
+          </ul>
+        </div><div><div class="tip"><b>MY TIP</b>Measure at your best time — first thing in the morning, or after a walk outside. Never right after hours at a screen.</div></div></div></div>
+      </article>
+
+      <article class="step acc rv" id="s1">
+        <button type="button" class="acc-head" aria-expanded="false"><span class="step-num">01</span><span class="step-tt"><span class="chips"><i>ALL DAY</i><i>MINDSET</i></span><h3>Make peace with the blur</h3></span><span class="step-x">+</span></button>
+        <div class="acc-body"><div class="step-grid"><div>
+          <p class="why"><b>Why I do this:</b> blur is a friendly reminder that my eye muscles are squeezing. Fighting it piles strain on strain. Accepting it — strangely — clears it faster.</p>
+          <ul class="how">
+            <li>When blur appears: <b>stop</b>. No squint, no lean-in. Blink, breathe out, and let the image come to me.</li>
+            <li>I greet it mentally — "message received" — then drop the effort.</li>
+            <li>Sometimes I imagine seeing from the <b>back of my head</b>, or pretend I have no eyes at all — then strain has nothing to hold onto.</li>
+          </ul>
+        </div><div><div class="tip"><b>WHAT I TELL MYSELF</b>"It's the things I stop doing that let me see." Effort is the enemy of clarity.</div></div></div></div>
+      </article>
+
+      <article class="step acc rv" id="s2">
+        <button type="button" class="acc-head" aria-expanded="false"><span class="step-num">02</span><span class="step-tt"><span class="chips"><i>3–10 MIN</i><i>2–3× DAILY</i></span><h3>Rest my eyes in darkness (palming)</h3></span><span class="step-x">+</span></button>
+        <div class="acc-body"><div class="step-grid"><div>
+          <p class="why"><b>Why I do this:</b> total darkness plus warmth tells my brain "nothing to see, nothing to do" — the deepest release my eye muscles can get.</p>
+          <ul class="how">
+            <li>Sit or lie with elbows supported. Cup my palms over <b>closed</b> eyes — no pressure on the lids.</li>
+            <li>Exclude every bit of light. Breathe low and slow. Think of a favourite memory.</li>
+            <li>Watch the colours behind my lids settle toward velvety black. Don't try — let it happen.</li>
+            <li>Once in a while, do one <b>long session</b> (an hour or more) so my eyes remember what total release feels like.</li>
+          </ul>
+        </div><div><div class="tip"><b>MY FAVOURITE TRICK</b>Palm right before sleep and the session quietly extends by about 8 hours. My Palming Timer in the Toolkit guides you.</div></div></div></div>
+      </article>
+
+      <article class="step acc rv" id="s3">
+        <button type="button" class="acc-head" aria-expanded="false"><span class="step-num">03</span><span class="step-tt"><span class="chips"><i>30 SEC</i><i>WHENEVER I STARE</i></span><h3>Blink like I mean it</h3></span><span class="step-x">+</span></button>
+        <div class="acc-body"><div class="step-grid"><div>
+          <p class="why"><b>Why I do this:</b> every blink washes, moistens and <b>feeds</b> my corneas (they have no blood supply — tears are their only food), rests the eyes, and resets focus.</p>
+          <ul class="how">
+            <li>Relaxed eyes blink every 2–4 seconds. Strained eyes manage 3–5 blinks a minute — I used to be one of them.</li>
+            <li>Catch a stare → <b>30 seconds of rapid, light, effortless blinks</b> to pay the debt.</li>
+            <li>Dry or itchy? A few <b>squeeze blinks</b>: tight close, then release. (Skip squeezes if you have high eye pressure.)</li>
+          </ul>
+        </div><div><div class="tip"><b>MY RULE</b>Always blink instead of squint. The Blink Trainer in my Toolkit shows you your own rate.</div></div></div></div>
+      </article>
+
+      <article class="step acc rv" id="s4">
+        <button type="button" class="acc-head" aria-expanded="false"><span class="step-num">04</span><span class="step-tt"><span class="chips"><i>5 MIN</i><i>DAILY</i></span><h3>See best where I look</h3></span><span class="step-x">+</span></button>
+        <div class="acc-body"><div class="step-grid"><div>
+          <p class="why"><b>Why I do this:</b> my retina is built for one pinhead-sized point of razor clarity, surrounded by a wide, motion-sensitive periphery. Trying to see a whole line clearly at once is anatomically impossible — and pure strain.</p>
+          <ul class="how">
+            <li><b>Two-thumbs check:</b> look at my left thumb — the right one is softer in the periphery. That's the design, not a defect.</li>
+            <li>Let interesting <b>details</b> lead my attention, one small thing at a time.</li>
+            <li>On the chart: look at a letter's <b>top</b> — the bottom is seen less clearly. Alternate.</li>
+          </ul>
+        </div><div><div class="tip"><b>WHAT I REMEMBER</b>Demanding the whole scene be sharp is "greedy vision." One detail, best at a time, is how truly sharp eyes actually see.</div></div></div></div>
+      </article>
+
+      <article class="step acc rv" id="s5">
+        <button type="button" class="acc-head" aria-expanded="false"><span class="step-num">05</span><span class="step-tt"><span class="chips"><i>2–3 MIN</i><i>2× DAILY</i></span><h3>Let the world swing</h3></span><span class="step-x">+</span></button>
+        <div class="acc-body"><div class="step-grid"><div>
+          <p class="why"><b>Why I do this:</b> healthy eyes never rest on a point — they shift constantly. When they move, still objects appear to sway in the opposite direction. That apparent motion is the signature of relaxed eyes.</p>
+          <ul class="how">
+            <li><b>Long swing:</b> feet apart, turn hips 90° each side; head and eyes follow; the room swings past. 1–2 minutes.</li>
+            <li><b>Sway:</b> gentle weight-shift side to side. Shrink it until I'm barely moving — the swing remains.</li>
+            <li><b>Letter swing:</b> on the chart, shift attention across one letter and imagine it rocking gently.</li>
+            <li>Eyes closed? Imagine the same motion — often easier, and it teaches the open-eye version.</li>
+          </ul>
+        </div><div><div class="tip"><b>MY RULE</b>A swing is something I <i>see</i>, not something I <i>do</i>. Attention shifts → eyes follow → head comes along. Never the reverse.</div></div></div></div>
+      </article>
+
+      <article class="step acc rv" id="s6">
+        <button type="button" class="acc-head" aria-expanded="false"><span class="step-num">06</span><span class="step-tt"><span class="chips"><i>WOVEN THROUGH THE DAY</i><i>MIND</i></span><h3>Think right for my sight</h3></span><span class="step-x">+</span></button>
+        <div class="acc-body"><div class="step-grid"><div>
+          <p class="why"><b>Why I do this:</b> I see largely with my mind. A wrong thought — <i>my eyes are weak, this is hard</i> — tightens them instantly. A perfect, effortless memory relaxes them just as fast.</p>
+          <ul class="how">
+            <li>I keep a <b>favourite memory</b>: one beloved, tiny, ultra-familiar image that appears instantly and perfectly.</li>
+            <li><b>The dot game:</b> remember a tiny black dot — one part best at a time, gently moving.</li>
+            <li><b>Flashing:</b> glance at a clear letter → close → remember it perfectly → glance at the same letter further away while holding the memory.</li>
+            <li>I retired toxic labels: "bad eye", "blind without glasses". Now I say: <i>my eyes are learning to relax.</i></li>
+          </ul>
+        </div><div><div class="tip"><b>WHAT I BELIEVE NOW</b>Think, expect, remember and imagine perfect vision — and for that moment, you have it.</div></div></div></div>
+      </article>
+
+      <article class="step acc rv" id="s7">
+        <button type="button" class="acc-head" aria-expanded="false"><span class="step-num">07</span><span class="step-tt"><span class="chips"><i>5–10 MIN</i><i>DAILY</i></span><h3>Posture, breath &amp; sleep</h3></span><span class="step-x">+</span></button>
+        <div class="acc-body"><div class="step-grid"><div>
+          <p class="why"><b>Why I do this:</b> my eyes hang off my neck — a craned neck means tugged eye muscles. And the retina is one of the body's hungriest oxygen consumers, so shallow breathing starves it.</p>
+          <ul class="how">
+            <li><b>Release up:</b> close my eyes; let the head float up, neck lengthen, chest lift, shoulders drop. Don't force "straight".</li>
+            <li><b>Gentle number count:</b> lie down; count 1–10 silently on the exhale only (~3 s); stop when the air runs out; let the inhale arrive by itself.</li>
+            <li><b>Sleep:</b> total darkness (no LEDs, no night-lights), on my back if possible, window open.</li>
+            <li>One eye worse in the morning? Check which side you sleep on — pillow pressure reshapes the cornea overnight.</li>
+          </ul>
+        </div><div><div class="tip"><b>TRY IT</b>The Breathing Guide in my Toolkit walks you through the exhale — the whole game.</div></div></div></div>
+      </article>
+
+      <article class="step acc rv" id="s8">
+        <button type="button" class="acc-head" aria-expanded="false"><span class="step-num">08</span><span class="step-tt"><span class="chips"><i>DAILY</i><i>LIGHT</i></span><h3>Get back into the light</h3></span><span class="step-x">+</span></button>
+        <div class="acc-body"><div class="step-grid"><div>
+          <p class="why"><b>Why I do this:</b> eyes are organs of light. Children who get <b>2–3 hours outdoors daily</b> are dramatically protected from myopia. Indoor light (100–500 lux) is a candle next to the sun's 20,000–100,000 lux.</p>
+          <ul class="how">
+            <li>Bank outdoor time every day — walk, eat outside, read in dappled shade.</li>
+            <li><b>Sunning:</b> face the sun with eyes <b>closed</b>, turn my head slowly side to side, 5–30 minutes.</li>
+            <li>Gradually open eyes briefly at 90° to the sun, blink, close. Comfort is the law — never force, never squint.</li>
+            <li>Wean off sunglasses: replace the tint with rapid blinking.</li>
+          </ul>
+        </div><div><div class="tip"><b>WHY</b>Habitual sunglasses deepen the light-sensitivity they claim to treat. My eyes want the full spectrum.</div></div></div></div>
+      </article>
+
+      <article class="step acc rv" id="s9">
+        <button type="button" class="acc-head" aria-expanded="false"><span class="step-num">09</span><span class="step-tt"><span class="chips"><i>WEEKLY</i><i>THE ENDGAME</i></span><h3>Step down my glasses</h3></span><span class="step-x">+</span></button>
+        <div class="acc-body"><div class="step-grid"><div>
+          <p class="why"><b>Why I do this:</b> a full prescription tells my brain "all is fine — keep squeezing." A slightly weaker lens gives my eyes room to let go.</p>
+          <ul class="how">
+            <li>Get a <b>reduced prescription</b>: 0.25–1.00 D lower, aiming for ~20/40 acuity with the strongest practice pair.</li>
+            <li>Leave astigmatism cylinders ≤ 1.50 D out entirely; halve anything above 2.00 D. Never rotate the axis.</li>
+            <li><b>Never wear the full prescription for close work.</b> Keep one legal pair (≥20/40) for driving.</li>
+            <li>When the <b>20-line is easy from 20 ft</b> with the current lenses → order the next step down.</li>
+            <li>Celebrate quarters: −0.50 → −0.25 gains you <b>78 inches</b> of clarity. The last quarter is the step into infinity.</li>
+          </ul>
+        </div><div><div class="tip"><b>LOG IT</b>My Tracker below saves your far point week by week — watching it climb is the best motivation there is.</div></div></div></div>
+      </article>
+
+      <article class="step acc rv" id="s10">
+        <button type="button" class="acc-head" aria-expanded="false"><span class="step-num">10</span><span class="step-tt"><span class="chips"><i>EVERY MEAL</i><i>FUEL</i></span><h3>Fuel my eyes</h3></span><span class="step-x">+</span></button>
+        <div class="acc-body"><div class="step-grid"><div>
+          <p class="why"><b>Why I do this:</b> the retina burns nutrients faster than almost any tissue. Refined sugar depletes the very minerals my eyes need — and higher sugar intake goes together with more myopia.</p>
+          <ul class="how">
+            <li><b>Daily green:</b> kale is #1, spinach #2. I blend 2–3 oranges + a handful of kale + celery.</li>
+            <li>Add colour: fruit, legumes, nuts &amp; seeds, mushrooms, whole grains.</li>
+            <li>Hydrate with plain water — my eyes move about a quart of fluid a day.</li>
+            <li>Cut refined sugar in all its disguises: corn syrup, agave, "natural sweetener".</li>
+          </ul>
+        </div><div><div class="tip"><b>SUGAR CRAVING?</b>My body wants sugar <i>with its trimmings</i> — fibre, vitamins, minerals. The real answer is fresh fruit.</div></div></div></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec dark" id="toolkit">
+  <div class="wrap">
+    <p class="kicker rv">Part 4 · The tools I use</p>
+    <h2 class="rv" data-d="1">Four tools that actually work</h2>
+    <p class="lead rv" data-d="2">Everything below runs right here — these are the exact tools I use on myself. Measure, time, count, breathe — then track the results.</p>
+
+    <div class="tools">
+      <div class="tool t6 rv">
+        <span class="tool-tag">TOOL 01 · MEASURE</span>
+        <h3>Far-Point → Dioptre Calculator</h3>
+        <p>Slide each eye to the distance where print just begins to blur. The formula I use: <b style="color:var(--amber)">100 ÷ cm = dioptres</b>.</p>
+        <div class="slider-row"><label>RIGHT EYE</label><input type="range" id="rcm" min="8" max="200" value="50" aria-label="Right eye far point"><output id="rcmout">50 cm · 20 in</output></div>
+        <div class="slider-row"><label>LEFT EYE</label><input type="range" id="lcm" min="8" max="200" value="50" aria-label="Left eye far point"><output id="lcmout">50 cm · 20 in</output></div>
+        <div class="calc-out">
+          <div class="co"><small>RIGHT EYE (OD)</small><b id="rdio">−2.00 D</b><span id="rblur">blur begins at 50 cm</span></div>
+          <div class="co"><small>LEFT EYE (OS)</small><b id="ldio">−2.00 D</b><span id="lblur">blur begins at 50 cm</span></div>
+        </div>
+        <p class="calc-note" id="calcnote">First reduced pair: aim 0.50–1.00 D weaker than your stronger eye, giving roughly 20/40 acuity. Never below 20/40 for driving.</p>
+      </div>
+
+      <div class="tool t2 rv">
+        <span class="tool-tag">TOOL 02 · RETRAIN</span>
+        <h3>Blink Trainer</h3>
+        <p>30 seconds. Tap the button (or spacebar) once per blink. Relaxed eyes hit 15+.</p>
+        <div class="blinkzone">
+          <div class="blink-count"><span id="bcount">0</span><small>BLINKS</small></div>
+          <button type="button" class="tapbtn" id="tapbtn">TAP<br>= BLINK</button>
+          <div class="blink-bar"><i id="bbar"></i></div>
+          <p class="blink-verdict" id="bverdict">Press START, then blink along.</p>
+          <div class="tbtns"><button type="button" class="tbtn go" id="bstart">Start 30 s</button><button type="button" class="tbtn alt" id="breset">Reset</button></div>
+        </div>
+      </div>
+
+      <div class="tool t2 rv" data-d="1">
+        <span class="tool-tag">TOOL 03 · DEEP REST</span>
+        <h3>Palming Timer</h3>
+        <p>Cup your palms over closed eyes, exclude all light, and let the darkness do the work.</p>
+        <div class="ringbox">
+          <div class="ring">
+            <svg width="168" height="168" viewBox="0 0 190 190">
+              <circle cx="95" cy="95" r="80" fill="none" stroke="rgba(255,255,255,.14)" stroke-width="11"/>
+              <circle id="pring" cx="95" cy="95" r="80" fill="none" stroke="#f2a93b" stroke-width="11" stroke-linecap="round" stroke-dasharray="502.65" stroke-dashoffset="0"/>
+            </svg>
+            <div class="mid"><div><b id="ptime">3:00</b><small>REMAINING</small></div></div>
+          </div>
+          <div style="flex:1;min-width:9rem">
+            <div class="presets" id="ppresets">
+              <button type="button" data-s="60">1 MIN</button><button type="button" data-s="180" class="on">3 MIN</button><button type="button" data-s="300">5 MIN</button><button type="button" data-s="600">10 MIN</button>
+            </div>
+            <div class="tbtns"><button type="button" class="tbtn go" id="pstart">Begin</button><button type="button" class="tbtn alt" id="presetbtn">Reset</button></div>
+          </div>
+        </div>
+        <p class="guide-msg" id="pmsg">"Cup your palms — no pressure on the lids. Exclude every bit of light."</p>
+      </div>
+
+      <div class="tool t2 rv" data-d="2">
+        <span class="tool-tag">TOOL 04 · OXYGEN</span>
+        <h3>Gentle Breathing</h3>
+        <p>The retina is an oxygen furnace. Breathe in for 4, breathe out slowly for 8 — the exhale is the whole game.</p>
+        <div class="orbwrap">
+          <div class="orb" id="orb"></div>
+          <div class="bphase" id="bphase">READY</div>
+          <div class="bcount" id="bnum">—</div>
+          <div class="tbtns"><button type="button" class="tbtn go" id="brstart">Start breathing</button></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="routine">
+  <div class="wrap">
+    <p class="kicker rv">Part 5 · A day in my life</p>
+    <h2 class="rv" data-d="1">My relaxed daily routine</h2>
+    <p class="lead rv" data-d="2">No extra time needed — just different habits inside the time I already have. At ~51% of waking hours in relaxed vision the slope reverses; at 75–80% progress becomes steady.</p>
+    <button type="button" class="lchip rv" data-d="2" data-ch="12">🔊 Listen to this part</button>
+    <div class="tl">
+      <div class="tli rv"><time>07:00</time><h4>Wake gently</h4><p>Eyes still closed: notice any tension, let it go. Imagine watching birds soar — my eyes follow softly. Open only when they want to.</p></div>
+      <div class="tli rv"><time>07:10</time><h4>Breath + morning sunning</h4><p>Three minutes of long exhales, then face the rising sun with closed lids, head turning slowly side to side.</p></div>
+      <div class="tli rv"><time>09:00</time><h4>First chart glance</h4><p>Thirty seconds at my optimal practice distance. Easiest lines only, one eye at a time, blink and swing. A warm-up, not a test.</p></div>
+      <div class="tli rv"><time>11:00</time><h4>Catch a stare → rapid blinks</h4><p>Every screen session steals my blink rate. Reset it. Look up, open my periphery, find the wall behind the monitor.</p></div>
+      <div class="tli rv"><time>13:00</time><h4>Lunch outside</h4><p>Twenty minutes of real light (20,000+ lux) beats any lamp. Walk, and let the background stream past — the walking swing does itself.</p></div>
+      <div class="tli rv"><time>16:00</time><h4>Posture + breath check</h4><p>Chin off the chest, shoulders down, three long exhales. Small print at my near point for two minutes — the thin white line under the letters.</p></div>
+      <div class="tli rv"><time>19:30</time><h4>Sunset sunning + palming</h4><p>Five minutes of closed-lid sun, then five minutes of palming with my favourite memory. The day's strain leaves here, not in my sleep.</p></div>
+      <div class="tli rv"><time>22:30</time><h4>Sleep in true darkness</h4><p>No LEDs, no night-lights, on my back if I can. One long minute of the long swing before I drift — and eight more hours of palming by proxy.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="glasses">
+  <div class="wrap">
+    <p class="kicker rv">Part 6 · How I'm leaving glasses behind</p>
+    <h2 class="rv" data-d="1">My exit ladder</h2>
+    <p class="lead rv" data-d="2">Full-strength lenses lock the strain in place. Each rung down gives my eyes room to let go — and the chart tells me exactly when to move.</p>
+    <button type="button" class="lchip rv" data-d="2" data-ch="11">🔊 Listen to this part</button>
+    <div class="gl-grid">
+      <div class="ladder rv">
+        <div class="rung"><b>−3.00</b><span>My old full prescription — the "all is fine, keep squeezing" message</span></div>
+        <p class="down">↓ order 0.50–1.00 D weaker (aim ≈ 20/40 acuity)</p>
+        <div class="rung"><b>−2.25</b><span>First practice pair — blur becomes a training signal, not a fog</span></div>
+        <p class="down">↓ step down each time the 20-line is easy from 20 ft</p>
+        <div class="rung"><b>−1.50</b><span>Most of the day is now glasses-optional</span></div>
+        <p class="down">↓ quarters get bigger: −0.50 → −0.25 gains you 78 inches</p>
+        <div class="rung"><b>−0.75</b><span>Screens and reading fully unaided; one pair kept for driving</span></div>
+        <p class="down">↓ the last quarter is the step into infinity</p>
+        <div class="rung free"><b>0.00 ∞</b><span>Clear by my own eyes — the ladder burns behind me</span></div>
+      </div>
+      <ul class="rules rv" data-d="1">
+        <li><span class="ok">✓</span><span><b>Reduced sphere:</b> 0.25–1.00 D weaker than full correction, strongest pair ≈ 20/40.</span></li>
+        <li><span class="ok">✓</span><span><b>Cylinders ≤ 1.50 D:</b> leave out entirely. Above 2.00 D, halve them. Never change the axis.</span></li>
+        <li><span class="no">✕</span><span><b>No bifocals / progressives</b> — they breed neck tension and astigmatism.</span></li>
+        <li><span class="no">✕</span><span><b>No photochromic or UV coatings</b> — my eyes need the full spectrum.</span></li>
+        <li><span class="ok">✓</span><span><b>Anti-scratch is fine.</b> Buy online — a few weeks' pair shouldn't cost a fortune.</span></li>
+        <li><span class="no">✕</span><span><b>Never the full prescription for close work.</b> That forces the eyes to fight their own lenses.</span></li>
+        <li><span class="ok">✓</span><span><b>Keep one legal pair (≥20/40) for driving</b> and any safety-critical task. Common sense is part of the method.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="fuel" style="background:var(--bg2)">
+  <div class="wrap">
+    <p class="kicker rv">Part 7 · What I eat &amp; how I use light</p>
+    <h2 class="rv" data-d="1">Feed the retina, bank the sun</h2>
+    <button type="button" class="lchip rv" data-d="1" data-ch="10">🔊 Listen to this part</button>
+    <div class="fuel-grid">
+      <div class="fcard rv">
+        <span class="sub">Nutrition</span>
+        <h3>My eye-food list</h3>
+        <ul class="eat">
+          <li><b>Kale — #1, spinach — #2.</b> Lutein + zeaxanthin for the macula. Daily.</li>
+          <li>Colour: berries, citrus, carrots, sweet potato, red peppers.</li>
+          <li>Legumes, nuts &amp; seeds, mushrooms, whole grains.</li>
+          <li>Plain water — the eye moves about a quart of fluid a day.</li>
+        </ul>
+        <ul class="avoid">
+          <li>Refined sugar in every disguise (it depletes calcium, sodium, phosphorus).</li>
+          <li>Alcohol, excess caffeine, sodas — all dehydrating.</li>
+          <li>Fried &amp; processed food, mega-dose supplements.</li>
+        </ul>
+        <div class="smoothie"><b>MY DAILY GREEN</b>2–3 oranges + a handful of kale or spinach + a stalk of celery. Blend until smooth. Chew it a little — digestion starts in the mouth.</div>
+      </div>
+      <div class="fcard rv" data-d="1">
+        <span class="sub">Sunlight</span>
+        <h3>How I sun my eyes</h3>
+        <div class="lvls">
+          <div class="lvl"><b>L1</b><div><h5>Back to the sun</h5><p>Eyes closed, head turning side to side. Build comfort with the light through the lids.</p></div></div>
+          <div class="lvl"><b>L2</b><div><h5>Face the sun</h5><p>Lids closed, slow 90° turns — warmth on one eye, then the other. Imagine the sun swinging.</p></div></div>
+          <div class="lvl"><b>L3</b><div><h5>Brief open glances</h5><p>Open eyes at 90° to the sun for a flash, blink, close. Inward only at my own pace. Comfort is the law.</p></div></div>
+        </div>
+        <div class="sunfact">
+          <div class="sf"><b>2–3 h</b><small>daily outdoor time that protects children's vision (1 h is not enough)</small></div>
+          <div class="sf"><b>48% → 9%</b><small>childhood myopia: sleeping with lights on vs. true darkness in the first two years</small></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="tracker">
+  <div class="wrap">
+    <p class="kicker rv">Part 8 · Proof over time</p>
+    <h2 class="rv" data-d="1">My progress tracker</h2>
+    <p class="lead rv" data-d="2">Log your far point (cm) for each eye once a week. Every centimetre is released muscle. Saved privately in your browser.</p>
+    <button type="button" class="lchip rv" data-d="2" data-ch="13">🔊 Listen to this part</button>
+    <div class="trk-card rv" data-d="2">
+      <div class="trk-form">
+        <div><label for="tdate">Date</label><input type="date" id="tdate"></div>
+        <div><label for="trcm">Right eye · cm</label><input type="number" id="trcm" min="5" max="400" placeholder="e.g. 33"></div>
+        <div><label for="tlcm">Left eye · cm</label><input type="number" id="tlcm" min="5" max="400" placeholder="e.g. 35"></div>
+        <div><label for="tnote">Note (optional)</label><input type="text" id="tnote" placeholder="after morning walk…"></div>
+        <button type="button" class="trk-add" id="tadd">+ LOG IT</button>
+      </div>
+      <div class="trk-stats" id="tstats"></div>
+      <div class="sparks">
+        <div class="spark"><h5>RIGHT EYE — FAR POINT (CM) OVER TIME</h5><svg id="sparkR" width="100%" height="70" viewBox="0 0 300 70" preserveAspectRatio="none" role="img" aria-label="Right eye progress chart"></svg></div>
+        <div class="spark"><h5>LEFT EYE — FAR POINT (CM) OVER TIME</h5><svg id="sparkL" width="100%" height="70" viewBox="0 0 300 70" preserveAspectRatio="none" role="img" aria-label="Left eye progress chart"></svg></div>
+      </div>
+      <div class="entries" id="tlist"></div>
+      <button type="button" class="trk-clear" id="tclear">clear all data</button>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="faq" style="background:var(--bg2)">
+  <div class="wrap">
+    <p class="kicker rv" style="justify-content:center">Part 9 · Questions people ask me</p>
+    <h2 class="rv" data-d="1" style="text-align:center">Honest answers</h2>
+    <button type="button" class="lchip rv" data-d="1" data-ch="14" style="display:flex;margin:0 auto 1rem">🔊 Listen to my closing words</button>
+    <div class="faq">
+      <div class="qa acc rv"><button type="button" class="acc-head" aria-expanded="false">How fast will I see results?<span class="step-x">+</span></button><div class="acc-body"><p><b>Flashes of clarity come first</b> — a letter snaps sharp for a second, then blurs again. With daily practice the flashes lengthen and fuse into steady vision. Some people see big changes in weeks, others take months. Consistency beats intensity.</p></div></div>
+      <div class="qa acc rv"><button type="button" class="acc-head" aria-expanded="false">Is this just eye exercises?<span class="step-x">+</span></button><div class="acc-body"><p><b>No — it's the opposite.</b> Exercises force the eyes where they don't want to go, which is more strain. This is about <b>undoing</b>: releasing the squeeze so the eyes do what they already know how to do.</p></div></div>
+      <div class="qa acc rv"><button type="button" class="acc-head" aria-expanded="false">Do I have to throw away my glasses?<span class="step-x">+</span></button><div class="acc-body"><p>No. <b>Step them down</b> gradually and keep a legal ≥20/40 pair for driving and safety-critical tasks. The only hard rule: never wear your full prescription for close work.</p></div></div>
+      <div class="qa acc rv"><button type="button" class="acc-head" aria-expanded="false">I had LASIK / I wear contacts. Can this still help?<span class="step-x">+</span></button><div class="acc-body"><p><b>Yes.</b> Surgery reshapes the cornea but doesn't remove the strain that caused the blur — which is why regression happens. Relaxation work can still ease dryness, halos and residual blur.</p></div></div>
+      <div class="qa acc rv"><button type="button" class="acc-head" aria-expanded="false">What about astigmatism?<span class="step-x">+</span></button><div class="acc-body"><p>It's an <b>uneven pull</b> from the six eye muscles — often fed by habitual head tilts, head turns, or scanning with the eyes while the head stays frozen (very common at desks). Release the imbalance and correct the posture habit, and cylinders regularly drop.</p></div></div>
+      <div class="qa acc rv"><button type="button" class="acc-head" aria-expanded="false">Is it safe to look at the sun?<span class="step-x">+</span></button><div class="acc-body"><p>The routine I use is <b>closed-lid and gradual</b> — L1 and L2 never open the eyes, and L3 opens them only at 90° away, briefly, blinking, and only when comfortable. Never force open eyes into the sun, never stare, and let discomfort be the stop signal.</p></div></div>
+      <div class="qa acc rv"><button type="button" class="acc-head" aria-expanded="false">My eye doctor says vision can't improve…<span class="step-x">+</span></button><div class="acc-body"><p>Ask one question: <b>why does your vision fluctuate?</b> Better in the morning, outdoors, after rest — worse at night, stressed, at a screen? A structurally "fixed" eyeball can't do that. Bring your own measurements — far point, acuity, week by week — to the conversation. Data is harder to dismiss than opinions.</p></div></div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="foot-big rv">See you <em>out there</em>.</p>
+    <div class="foot-grid">
+      <p class="rv">This website is my personal learning journal — everything here is written in my own words from what I've studied and practiced about natural vision improvement. It is <b>not medical advice</b>. Talk to a qualified eye-care professional before changing any prescription, and keep a legal pair for driving. If you experience sudden vision loss, pain, flashes or floaters — seek urgent care.</p>
+      <nav class="foot-nav rv" data-d="1">
+        <a href="#truth">What I Learned</a><a href="#test">Check Yourself</a><a href="#method">My Method</a><a href="#toolkit">My Tools</a><a href="#routine">Daily Routine</a><a href="#glasses">Glasses</a><a href="#fuel">Fuel &amp; Light</a><a href="#tracker">Tracker</a><a href="#faq">FAQ</a><a href="#top">↑ Back to top</a>
+      </nav>
+    </div>
+    <div class="foot-bottom">
+      <span>"THE FIRST PRINCIPLE IS THAT YOU MUST NOT FOOL YOURSELF — AND YOU ARE THE EASIEST PERSON TO FOOL."</span>
+      <span>BLINK OFTEN ◉ RECEIVE LIGHT ◉ LET THE WORLD SWING</span>
+    </div>
+  </div>
+</footer>
+
+<div class="player" id="player" role="region" aria-label="Audio guide player">
+  <div class="pl-inner">
+    <button type="button" class="pl-btn" id="plPrev" title="Previous chapter" aria-label="Previous chapter">⏮</button>
+    <button type="button" class="pl-btn pl-play" id="plPlay" title="Play / pause" aria-label="Play or pause">▶</button>
+    <button type="button" class="pl-btn" id="plNext" title="Next chapter" aria-label="Next chapter">⏭</button>
+    <div class="pl-info">
+      <div class="pl-title" id="plTitle">My clear eyes journey — audio guide</div>
+      <div class="pl-meta">
+        <span id="plIdx">— / 15</span>
+        <span class="pl-rate" role="group" aria-label="Speed">
+          <button type="button" data-r="0.85">Slow</button><button type="button" data-r="1" class="on">Normal</button><button type="button" data-r="1.25">Fast</button>
+        </span>
+      </div>
+    </div>
+    <label class="pl-follow"><input type="checkbox" id="plFollow" checked> Follow along</label>
+    <select id="plVoice" aria-label="Voice"></select>
+    <button type="button" class="pl-btn" id="plMin" title="Minimize" aria-label="Minimize player">▾</button>
+  </div>
+  <div class="pl-progress"><i id="plBar"></i></div>
+</div>
+<button type="button" class="pl-fab" id="plFab" title="Open audio guide" aria-label="Open audio guide">🎧</button>
+<div class="blink-bubble" id="blinkBubble">😊 Time to blink! Rapid, light, effortless.</div>
+
+<script>
+(function(){
+"use strict";
+var $=function(s,c){return (c||document).querySelector(s)},
+    $$=function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s))};
+
+var hdr=$('#hdr'),prog=$('#prog');
+addEventListener('scroll',function(){
+  hdr.classList.toggle('sc',scrollY>10);
+  var h=document.documentElement;
+  prog.style.width=(h.scrollTop/((h.scrollHeight-h.clientHeight)||1)*100)+'%';
+},{passive:true});
+
+var navLinks=$$('.navlinks a'),spySecs=navLinks.map(function(a){return $(a.getAttribute('href'))}).filter(Boolean);
+var spy=new IntersectionObserver(function(es){
+  es.forEach(function(e){
+    if(e.isIntersecting){
+      navLinks.forEach(function(a){a.classList.toggle('active',a.getAttribute('href')==='#'+e.target.id)});
+    }
+  });
+},{rootMargin:'-35% 0px -55% 0px'});
+spySecs.forEach(function(s){spy.observe(s)});
+
+var io=new IntersectionObserver(function(es){
+  es.forEach(function(e){
+    if(!e.isIntersecting)return;
+    var el=e.target;
+    el.style.transitionDelay=(el.dataset.d?el.dataset.d*90:0)+'ms';
+    el.classList.add('in');
+    $$('.cnt',el).forEach(function(c){
+      if(c.dataset.done)return;c.dataset.done='1';
+      var to=+c.dataset.to,t0=performance.now();
+      (function tick(t){var p=Math.min((t-t0)/1100,1);c.textContent=Math.round(to*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(tick)})(t0);
+    });
+    io.unobserve(el);
+  });
+},{threshold:.15});
+$$('.rv').forEach(function(el){io.observe(el)});
+
+function store(k,v){try{localStorage.setItem(k,v)}catch(e){}}
+function read(k){try{return localStorage.getItem(k)}catch(e){return null}}
+
+var themeTgl=$('#themeTgl');
+function setTheme(t){document.documentElement.setAttribute('data-theme',t);themeTgl.textContent=(t==='dusk')?'☀️':'🌙';store('oe_theme',t)}
+setTheme(read('oe_theme')||'day');
+themeTgl.addEventListener('click',function(){setTheme(document.documentElement.getAttribute('data-theme')==='dusk'?'day':'dusk')});
+
+var fs=parseFloat(read('oe_fs')||'1');
+function applyFs(){fs=Math.min(1.45,Math.max(.85,fs));document.documentElement.style.setProperty('--fscale',fs);store('oe_fs',fs);
+  $$('.acc.open .acc-body').forEach(function(b){b.style.maxHeight=b.scrollHeight+'px'})}
+$('#fsUp').addEventListener('click',function(){fs+=.1;applyFs()});
+$('#fsDown').addEventListener('click',function(){fs-=.1;applyFs()});
+applyFs();
+
+var blinkTgl=$('#blinkTgl'),blinkOn=read('oe_blink')!=='off';
+function paintBlinkTgl(){blinkTgl.classList.toggle('on',blinkOn)}
+paintBlinkTgl();
+blinkTgl.addEventListener('click',function(){blinkOn=!blinkOn;store('oe_blink',blinkOn?'on':'off');paintBlinkTgl()});
+var bubble=$('#blinkBubble');
+setInterval(function(){
+  if(!blinkOn||document.hidden)return;
+  bubble.classList.add('show');
+  setTimeout(function(){bubble.classList.remove('show')},4500);
+},80000);
+
+function bindAcc(root){
+  $$('.acc-head',root).forEach(function(h){
+    h.addEventListener('click',function(){
+      var it=h.parentElement,b=$('.acc-body',it),open=it.classList.toggle('open');
+      h.setAttribute('aria-expanded',open);
+      b.style.maxHeight=open?b.scrollHeight+'px':'0px';
+    });
+  });
+}
+bindAcc(document);
+addEventListener('resize',function(){$$('.acc.open .acc-body').forEach(function(b){b.style.maxHeight=b.scrollHeight+'px'})});
+function openStep(id){
+  var st=$('#'+id);if(!st)return;
+  if(!st.classList.contains('open')){$('.acc-head',st).click()}
+}
+var first=$('#s0');
+$('.acc-head',first).click();
+setTimeout(function(){$('.acc-body',first).style.maxHeight=$('.acc-body',first).scrollHeight+'px'},350);
+
+var demo=$('#eyedemo'),dbtn=$('#demobtn'),dcap=$('#democap');
+dbtn.addEventListener('click',function(){
+  var s=demo.classList.toggle('strained');
+  dbtn.textContent=s?'Show me the relaxed eye →':'Show me the strained eye →';
+  dcap.innerHTML=s?'<b>Strained eye:</b> the muscles squeeze the globe longer — light now focuses <i>in front of</i> the retina (red dot). Distance blurs. This is myopia.'
+                   :'<b>Relaxed eye:</b> round, so light lands exactly on the retina (dashed line). Distance vision is clear and effortless.';
+});
+
+var tis=$$('#tilist input'),meter=$('#meterfill'),snum=$('#scorenum'),verd=$('#verdict'),recs=$('#recs');
+var verdicts=[
+ 'Barely any strain flags — protect what you have with the daily routine and weekly measurements.',
+ 'Mild strain. A few habits are quietly squeezing your eyes — the practices will unwind them fast.',
+ 'Moderate strain. Your blur is being fed daily. Start with the priority steps below and measure weekly.',
+ 'High strain — which is good news: there is a lot of tension available to release. Expect early flashes of clarity.'];
+tis.forEach(function(i){
+  i.addEventListener('change',function(){
+    var on=tis.filter(function(x){return x.checked}),n=on.length;
+    snum.textContent=n;meter.style.width=(n*10)+'%';
+    verd.textContent=verdicts[n===0?0:(n<4?1:(n<7?2:3))];
+    var seen={},chips=[];
+    on.forEach(function(x){
+      if(!seen[x.dataset.rec]){seen[x.dataset.rec]=1;
+        var a=document.createElement('a');a.href='#'+x.dataset.rec;a.textContent=x.dataset.lb;
+        a.addEventListener('click',function(){openStep(x.dataset.rec)});
+        chips.push(a);}
+    });
+    recs.innerHTML='';
+    if(chips.length){chips.slice(0,4).forEach(function(c){recs.appendChild(c)})}
+    else{recs.innerHTML='<span class="empty">→ your priority steps will appear here</span>'}
+  });
+});
+
+var q=function(x){return Math.round(x*4)/4};
+function updCalc(){
+  var r=+$('#rcm').value,l=+$('#lcm').value;
+  $('#rcmout').textContent=r+' cm · '+Math.round(r/2.54)+' in';
+  $('#lcmout').textContent=l+' cm · '+Math.round(l/2.54)+' in';
+  var rd=q(100/r),ld=q(100/l);
+  $('#rdio').textContent='−'+rd.toFixed(2)+' D';
+  $('#ldio').textContent='−'+ld.toFixed(2)+' D';
+  $('#rblur').textContent='blur begins at '+r+' cm';
+  $('#lblur').textContent='blur begins at '+l+' cm';
+  var D=Math.max(rd,ld),note=$('#calcnote');
+  if(D<=0.75){note.textContent='You are in the "practice unaided" zone — most tasks need no lenses. Keep measuring weekly and protect your outdoor time.'}
+  else{
+    var lo=Math.max(.25,q(D-1)),hi=Math.max(.25,q(D-.5));
+    note.textContent='Stronger eye sets the pace (−'+D.toFixed(2)+' D). First reduced pair: −'+lo.toFixed(2)+' to −'+hi.toFixed(2)+' D, aiming for ~20/40 acuity. Never below 20/40 for driving.';
+  }
+}
+$('#rcm').addEventListener('input',updCalc);
+$('#lcm').addEventListener('input',updCalc);
+updCalc();
+
+var bRun=false,bT=30,bCount=0,bInt=null;
+var bcountEl=$('#bcount'),bbar=$('#bbar'),bverdict=$('#bverdict'),tap=$('#tapbtn'),bstart=$('#bstart');
+function bEnd(){
+  bRun=false;clearInterval(bInt);bT=0;bbar.style.width='0%';tap.classList.remove('hot');
+  var per=bCount*2;
+  bverdict.innerHTML=bCount<8?('<b style="color:var(--coral)">'+bCount+' blinks (~'+per+'/min).</b> Low — a staring habit is likely. Do 30 s of rapid blinks whenever you catch a stare.')
+    :bCount<15?('<b style="color:var(--amber)">'+bCount+' blinks (~'+per+'/min).</b> Decent! Relaxed eyes blink 15–30× per 30 s. Keep practicing.')
+    :('<b style="color:var(--mint)">'+bCount+' blinks (~'+per+'/min).</b> Excellent — that\'s a healthy, relaxed blink rate. Your corneas thank you.');
+  bstart.textContent='Start 30 s';
+}
+bstart.addEventListener('click',function(){
+  if(bRun)return;
+  bRun=true;bT=30;bCount=0;bcountEl.textContent='0';bbar.style.width='100%';
+  bverdict.textContent='Blink along — tap the button or hit spacebar.';
+  bstart.textContent='…blinking';tap.classList.add('hot');
+  bInt=setInterval(function(){bT-=.1;bbar.style.width=(bT/30*100)+'%';if(bT<=0)bEnd()},100);
+});
+$('#breset').addEventListener('click',function(){
+  clearInterval(bInt);bRun=false;bT=30;bCount=0;bcountEl.textContent='0';bbar.style.width='100%';
+  bverdict.textContent='Press START, then blink along.';bstart.textContent='Start 30 s';tap.classList.remove('hot');
+});
+function doBlink(){if(!bRun)return;bCount++;bcountEl.textContent=bCount}
+tap.addEventListener('pointerdown',doBlink);
+addEventListener('keydown',function(e){if(e.code==='Space'&&bRun){e.preventDefault();doBlink()}});
+
+var CIRC=2*Math.PI*80,pring=$('#pring'),ptime=$('#ptime'),pmsg=$('#pmsg');
+var pT=180,pR=180,pEl=0,pRun=null;
+var pMsgs=['"Cup your palms — no pressure on the lids. Exclude every bit of light."','"Sink the shoulders. Let the elbows be heavy."','"Think of your favourite memory — one tiny, beloved detail."','"Watch the darkness behind your lids deepen…"','"Imagine your eye sockets empty. Nothing to see, nothing to do."','"Breathe low and slow. Exhale longer than you inhale."','"The darker it gets, the deeper the release."'];
+function fmt(s){return Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0')}
+function pDraw(){ptime.textContent=fmt(Math.max(0,pR));pring.style.strokeDashoffset=CIRC*(1-Math.max(0,pR)/pT)}
+$$('#ppresets button').forEach(function(b){
+  b.addEventListener('click',function(){
+    $$('#ppresets button').forEach(function(x){x.classList.remove('on')});
+    b.classList.add('on');pT=pR=+b.dataset.s;pEl=0;pDraw();pmsg.textContent=pMsgs[0];
+  });
+});
+$('#pstart').addEventListener('click',function(){
+  var btn=this;
+  if(pRun){clearInterval(pRun);pRun=null;btn.textContent='Resume';return}
+  btn.textContent='Pause';
+  pRun=setInterval(function(){
+    pR-=.25;pEl+=.25;pDraw();
+    pmsg.textContent=pMsgs[Math.floor(pEl/12)%pMsgs.length];
+    if(pR<=0){clearInterval(pRun);pRun=null;pR=0;pDraw();btn.textContent='Begin';
+      pmsg.textContent='Well done. Uncover slowly, blink a few times — and notice how the world looks now.';}
+  },250);
+});
+$('#presetbtn').addEventListener('click',function(){
+  clearInterval(pRun);pRun=null;pR=pT;pEl=0;pDraw();$('#pstart').textContent='Begin';pmsg.textContent=pMsgs[0];
+});
+pDraw();
+
+var orb=$('#orb'),bphase=$('#bphase'),bnum=$('#bnum'),brstart=$('#brstart');
+var brRun=false,brTimers=[];
+function brClear(){brTimers.forEach(function(t){if(t.i)clearInterval(t.i);else clearTimeout(t)});brTimers=[]}
+function brLoop(){
+  if(!brRun)return;
+  orb.style.transition='transform 4s cubic-bezier(.4,0,.4,1)';orb.style.transform='scale(1.35)';
+  bphase.textContent='BREATHE IN · NOSE';bnum.textContent='';
+  brTimers.push(setTimeout(function(){
+    if(!brRun)return;
+    orb.style.transition='transform 8s cubic-bezier(.4,0,.4,1)';orb.style.transform='scale(1)';
+    bphase.textContent='BREATHE OUT · SLOWLY';
+    var n=8;bnum.textContent=n;
+    var iv=setInterval(function(){n--;if(n>0)bnum.textContent=n;else bnum.textContent='…'},1000);
+    brTimers.push({i:iv});
+    brTimers.push(setTimeout(function(){clearInterval(iv);brLoop()},8000));
+  },4000));
+}
+brstart.addEventListener('click',function(){
+  if(brRun){brRun=false;brClear();orb.style.transition='transform 1s';orb.style.transform='scale(1)';
+    bphase.textContent='PAUSED';bnum.textContent='—';brstart.textContent='Start breathing';return}
+  brRun=true;brstart.textContent='Stop';brLoop();
+});
+
+var KEY='ce_log_v1',log=[];
+try{log=JSON.parse(read(KEY)||'[]')}catch(e){log=[]}
+function saveLog(){store(KEY,JSON.stringify(log))}
+$('#tdate').value=new Date().toISOString().slice(0,10);
+function drawSpark(svg,vals,color){
+  if(!vals.length){svg.innerHTML='<text x="8" y="40" font-size="10" fill="currentColor" opacity=".5" font-weight="700">no data yet — log your first far point above</text>';return}
+  var w=300,h=70,p=8,mn=Math.min.apply(null,vals)-2,mx=Math.max.apply(null,vals)+2;
+  var pts=vals.map(function(v,i){return [vals.length===1?w/2:p+i*(w-2*p)/(vals.length-1),h-p-(v-mn)/(mx-mn)*(h-2*p)]});
+  var s='';
+  if(pts.length>1)s+='<polyline points="'+pts.map(function(pt){return pt.join(',')}).join(' ')+'" fill="none" stroke="'+color+'" stroke-width="2.5" stroke-linejoin="round"/>';
+  pts.forEach(function(pt){s+='<circle cx="'+pt[0]+'" cy="'+pt[1]+'" r="3.5" fill="'+color+'"/>'});
+  s+='<text x="'+(w-8)+'" y="14" text-anchor="end" font-size="11" fill="'+color+'" font-weight="700">'+vals[vals.length-1]+' cm</text>';
+  svg.innerHTML=s;
+}
+function renderTrk(){
+  var list=$('#tlist'),stats=$('#tstats');
+  var sorted=log.slice().sort(function(a,b){return a.d<b.d?-1:1});
+  drawSpark($('#sparkR'),sorted.filter(function(e){return e.r}).map(function(e){return +e.r}),'#0e5e52');
+  drawSpark($('#sparkL'),sorted.filter(function(e){return e.l}).map(function(e){return +e.l}),'#a86f14');
+  if(!log.length){list.innerHTML='<div class="trk-empty">No entries yet. Your first measurement is the most important one — take it today.</div>';stats.innerHTML='';return}
+  var rs=sorted.filter(function(e){return e.r}),ls=sorted.filter(function(e){return e.l});
+  function delta(a){
+    if(a.length<2)return'';
+    var d=+a[a.length-1][1]-+a[0][1];
+    return d>0?' <span class="up">↑ +'+d+' cm clearer</span>':(d<0?' <span class="up" style="color:var(--coral)">↓ '+d+' cm</span>':'');
+  }
+  function f(a){return a.length?(a[0][1]+'→'+a[a.length-1][1]+' cm'):''}
+  stats.innerHTML=
+    '<div class="tstat"><small>ENTRIES</small><b>'+log.length+'</b></div>'+
+    '<div class="tstat"><small>RIGHT EYE</small><b>'+(f(rs.map(function(e){return[e.d,e.r]}))||'—')+'</b>'+delta(rs.map(function(e){return[e.d,e.r]}))+'</div>'+
+    '<div class="tstat"><small>LEFT EYE</small><b>'+(f(ls.map(function(e){return[e.d,e.l]}))||'—')+'</b>'+delta(ls.map(function(e){return[e.d,e.l]}))+'</div>'+
+    '<div class="tstat"><small>REMEMBER</small><b style="font-size:.8rem">100 ÷ cm = D</b></div>';
+  list.innerHTML='';
+  log.slice().sort(function(a,b){return a.d<b.d?1:-1}).forEach(function(e){
+    var idx=log.indexOf(e),row=document.createElement('div');row.className='ent';
+    row.innerHTML='<span>'+e.d+'</span><span>OD '+(e.r?e.r+' cm · ≈−'+(100/e.r).toFixed(2)+' D':'—')+'</span><span>OS '+(e.l?e.l+' cm · ≈−'+(100/e.l).toFixed(2)+' D':'—')+'</span>';
+    var del=document.createElement('button');del.type='button';del.className='del';del.textContent='✕';del.title='delete';
+    del.addEventListener('click',function(){log.splice(idx,1);saveLog();renderTrk()});
+    row.appendChild(del);list.appendChild(row);
+  });
+}
+$('#tadd').addEventListener('click',function(){
+  var d=$('#tdate').value||new Date().toISOString().slice(0,10);
+  var r=$('#trcm').value,l=$('#tlcm').value;
+  if(!r&&!l){$('#trcm').focus();return}
+  log.push({d:d,r:r?+r:null,l:l?+l:null});
+  saveLog();renderTrk();
+  $('#trcm').value='';$('#tlcm').value='';$('#tnote').value='';
+});
+$('#tclear').addEventListener('click',function(){
+  if(confirm('Delete all logged measurements?')){log=[];saveLog();renderTrk()}
+});
+renderTrk();
+
+var CHAPTERS=[
+{sec:'top',title:'Welcome to my journey',text:"Hello, and welcome. This is my personal guide to seeing clearly again. I used to believe my blurry distance vision was something I was stuck with forever. Then I learned something that changed everything: my eyes were never weak, they were just tired. Blurry vision is not a life sentence. It is a message, asking me to release the strain. Sit back, close your eyes if you like, and let me walk you through everything I learned. Use the next and previous buttons to move through the guide at your own pace."},
+{sec:'truth',title:'The biggest thing I learned',text:"Let me share the biggest thing I learned. Your eyeball is a small ball of fluid, kept round by gentle pressure. Around it sit six tiny muscles. When those muscles stay tense, they squeeze the eyeball longer, and a longer eye sees distance in blur. Just one extra millimetre of length equals two to three dioptres of nearsightedness. That is not a defect. It is a muscle habit. And habits can change. Your vision already proves it. It shifts during the day. Better when rested, worse when tired. Glasses do not release the squeeze. They only freeze it in place. The real answer is relaxation."},
+{sec:'test',title:'Check your own strain habits',text:"Before I share my practices, let's find your strain patterns. On this page there is a simple checklist of ten everyday habits. Things like staring at screens, squinting, craning your neck, or spending most of the day indoors. These are all habits I caught in myself. Tick the ones that sound like you. Your score builds a personal plan, and points you to the practices that will help you most. Remember, every habit you notice is a habit you can release."},
+{sec:'s1',title:'Practice 1 · Make peace with the blur',text:"My practices begin with two gentle steps. First, know your starting point. Hold small print at arm's length and slowly bring it closer until it is just clear. Measure that distance in centimetres for each eye. One hundred divided by that number gives your dioptres. Second, and this is the heart of everything I do, make peace with the blur. Blur is your friendly reminder that the eye muscles are squeezing. Stop fighting it. Stop squinting. Accept it, breathe, and let it soften. When you stop fighting blur, it begins to leave."},
+{sec:'s2',title:'Practice 2 · Rest your eyes in darkness',text:"Now, the deepest rest your eyes can get. Palming. Sit comfortably, elbows supported, and cup your palms over your closed eyes. No pressure. Shut out every bit of light. Breathe low and slow. Think of something you love. A favourite memory, a beloved pet, a tiny detail you can picture perfectly. The darker the field behind your eyelids, the deeper the rest. Palm for a few minutes, two or three times a day. And once, try one long session of an hour or more, so your eyes remember what total release feels like."},
+{sec:'s3',title:'Practice 3 · Blink like you mean it',text:"Here is the most underrated tool I found. Blinking. Every blink washes your eyes, feeds your corneas, rests your muscles, and refocuses your sight. Relaxed eyes blink every two to four seconds. Strained eyes stare, sometimes only three or four blinks a minute. So here is my rule. Always blink instead of squint. Whenever you catch yourself staring, at a screen, a book, the distance, give your eyes thirty seconds of quick, light, effortless blinks. It resets everything."},
+{sec:'s4',title:'Practice 4 · See best where you look',text:"Your retina is designed for one tiny point of razor sharp clarity, right where you look, surrounded by a wide, soft, moving periphery. Trying to see a whole line clearly at once is anatomically impossible, and it creates strain. So let details lead your attention. Look at one small thing at a time. Hold a thumb up. Look at the left thumb, and the right one is softer. That is not a flaw. That is the design. See best where you look, and let everything else be gentle."},
+{sec:'s5',title:'Practice 5 · Let the world swing',text:"Healthy eyes never rest on one point. They shift, constantly, like a camera in motion. And when your eyes move, the still world appears to sway gently in the opposite direction. Try it. Stand with feet apart and slowly turn your hips from side to side, letting your head and eyes follow. The room swings past you. That apparent motion is the signature of relaxed eyes. As you practise, make the movement smaller and smaller, until the world keeps swaying with just a whisper of motion. Let the world move. A still world is a staring world."},
+{sec:'s6',title:'Practice 6 · Think right for your sight',text:"Your eyes see, but your brain does the seeing. Wrong thoughts, like my eyes are weak, this is hard, it will never get better, tighten the eye muscles instantly. So give your mind a better job. Keep a favourite memory. One small, beloved image you can picture perfectly in an instant. When strain creeps in, recall it, and your eyes soften. And here is a beautiful trick. Imagine the blur already cleared. Pretend you can see the details you are missing. Imagination, done gently, is rehearsal for clarity."},
+{sec:'s7',title:'Practice 7 · Posture, breath and sleep',text:"Your eyes hang from your neck, so your whole body joins the lesson. Let your head float up, your neck lengthen, your shoulders drop. Sleep in true darkness, no little lights, no glowing screens, and if you can, on your back. And breathe. The retina is one of the hungriest oxygen consumers in your body. Try the gentle number count. Lie down, count one to ten silently on the exhale only, then let the inhale arrive by itself. Long, easy exhales. Your eyes drink the oxygen."},
+{sec:'fuel',title:'Fuel and sunlight',text:"Two more friends for your eyes. Food and sunlight. Eat your greens. Kale and spinach are eye superfoods. Add colourful fruit, nuts and seeds, and drink plenty of water. Cut back on refined sugar, which steals the minerals your eyes need. And get outside. Children who spend two to three hours a day outdoors protect their vision dramatically. Let natural light into your eyes, without sunglasses, starting gently. Face the sun with closed eyelids, turn your head slowly, and let your eyes grow comfortable with the light, day by day."},
+{sec:'glasses',title:'My exit ladder from glasses',text:"If you wear glasses, here is the exit ladder I follow. Full strength lenses tell your brain, everything is fine, keep squeezing. So step down. Ask for a reduced prescription, typically half to one dioptre weaker, giving about twenty forty vision. Keep one legal pair for driving, and never wear your full prescription for close work. Every few weeks, when the twenty line of the chart is easy from twenty feet, step down again. Celebrate every quarter dioptre. From minus one quarter to zero is a step into infinity."},
+{sec:'routine',title:'My relaxed daily routine',text:"Here is my day, the relaxed way. Morning. Wake without an alarm if you can, keep your eyes closed a moment, palm, and catch some early light. Through the day. Blink often, keep your peripheral vision open, take screen breaks, and step outside. Evening. Sun your closed eyes at sunset, palm again, dim the lights, and sleep in darkness. None of this takes extra time. It simply changes how you use the time you have. Aim for relaxed seeing just over half your waking hours, and the slope reverses."},
+{sec:'tracker',title:'Track your progress',text:"What you measure, improves. Once a week, check your far point, the distance where small print just begins to blur, for each eye. Write it down. One hundred divided by centimetres gives your dioptres. Every centimetre gained is released muscle. Every quarter dioptre is real ground. There is a tracker on this page that saves your entries privately in your browser. Watching the line climb, week by week, is the best motivation there is."},
+{sec:'faq',title:'My closing words',text:"And that, dear listener, is everything I learned. No eye exercises, no effort, no strain. Just release. As your eyes relax, you may notice happy side effects. Brighter colours, deeper depth, fewer headaches, more confidence. Be patient with yourself. Progress is not a straight line. Some days are simply softer than others. Keep blinking, keep resting your eyes, keep stepping outside. And remember, this is my personal journey, not medical advice, so keep your eye doctor in the loop. Until next time. Blink often, receive the light, and let the world swing. See you out there."}
+];
+
+var player=$('#player'),plPlay=$('#plPlay'),plTitle=$('#plTitle'),plIdx=$('#plIdx'),plBar=$('#plBar'),
+    plVoice=$('#plVoice'),plFollow=$('#plFollow'),listenBtn=$('#listenBtn');
+var cur=0,playing=false,follow=true,rate=1,voice=null,session=0,chunkQueue=[],chunkIdx=0;
+var hasSpeech=('speechSynthesis' in window);
+
+function loadVoices(){
+  if(!hasSpeech)return;
+  var vs=speechSynthesis.getVoices().filter(function(v){return v.lang&&v.lang.toLowerCase().indexOf('en')===0});
+  if(!vs.length)vs=speechSynthesis.getVoices();
+  plVoice.innerHTML='';
+  vs.forEach(function(v,i){
+    var o=document.createElement('option');o.value=i;o.textContent=v.name.replace(/Microsoft |Google /,'')+' ('+v.lang+')';
+    plVoice.appendChild(o);
+  });
+  var pref=-1;
+  vs.forEach(function(v,i){
+    var n=v.name.toLowerCase();
+    if(pref<0&&(n.indexOf('google us english')>-1||n.indexOf('aria')>-1||n.indexOf('samantha')>-1||n.indexOf('zira')>-1))pref=i;
+  });
+  if(pref<0)pref=0;
+  if(vs.length){plVoice.value=pref;voice=vs[pref]}
+}
+if(hasSpeech){
+  loadVoices();
+  if(speechSynthesis.onvoiceschanged!==undefined)speechSynthesis.onvoiceschanged=loadVoices;
+}
+plVoice.addEventListener('change',function(){
+  var vs=speechSynthesis.getVoices().filter(function(v){return v.lang&&v.lang.toLowerCase().indexOf('en')===0});
+  if(!vs.length)vs=speechSynthesis.getVoices();
+  voice=vs[+plVoice.value]||null;
+  if(playing)speakChapter(cur,true);
+});
+
+function splitSentences(t){return t.match(/[^.!?]+[.!?]+\s*/g)||[t]}
+
+function glowSection(id){
+  $$('.now-speaking').forEach(function(el){el.classList.remove('now-speaking')});
+  var sec=$('#'+id);
+  if(sec){
+    sec.style.outline='3px solid var(--amber)';sec.style.outlineOffset='-3px';sec.classList.add('now-speaking');
+    if(follow)sec.scrollIntoView({behavior:'smooth',block:'start'});
+  }
+}
+function clearGlow(){$$('.now-speaking').forEach(function(el){el.classList.remove('now-speaking');el.style.outline='';el.style.outlineOffset=''})}
+
+function updatePlayerUI(){
+  plTitle.textContent=CHAPTERS[cur].title;
+  plIdx.textContent=(cur+1)+' / '+CHAPTERS.length;
+  plPlay.textContent=playing?'❚❚':'▶';
+  listenBtn.classList.toggle('playing',playing);
+  listenBtn.innerHTML=playing?'❚❚ Listening…':'🎧 Listen';
+  plBar.style.width=((cur+(chunkQueue.length?chunkIdx/chunkQueue.length:0))/CHAPTERS.length*100)+'%';
+}
+function stopSpeech(){session++;if(hasSpeech)speechSynthesis.cancel()}
+
+function speakNext(s){
+  if(s!==session||!playing)return;
+  if(chunkIdx>=chunkQueue.length){
+    if(cur<CHAPTERS.length-1){speakChapter(cur+1,true)}
+    else{playing=false;plPlay.textContent='▶';listenBtn.classList.remove('playing');listenBtn.innerHTML='🎧 Listen';
+      plTitle.textContent='Guide complete 🎉 Well done.';plBar.style.width='100%';clearGlow()}
+    return;
+  }
+  var u=new SpeechSynthesisUtterance(chunkQueue[chunkIdx]);
+  chunkIdx++;
+  if(voice)u.voice=voice;
+  u.rate=rate;u.pitch=1;
+  u.onend=function(){if(playing&&s===session){updatePlayerUI();speakNext(s)}};
+  u.onerror=function(){if(playing&&s===session)speakNext(s)};
+  speechSynthesis.speak(u);
+  updatePlayerUI();
+}
+function speakChapter(i,keepGlow){
+  if(!hasSpeech){alert('Sorry — this browser does not support speech. Try Chrome, Edge or Safari.');return}
+  cur=Math.max(0,Math.min(CHAPTERS.length-1,i));
+  playing=true;stopSpeech();
+  var s=session;
+  chunkQueue=splitSentences(CHAPTERS[cur].text);chunkIdx=0;
+  glowSection(CHAPTERS[cur].sec);
+  updatePlayerUI();
+  speakNext(s);
+}
+function openPlayer(){player.classList.add('show');player.classList.remove('min');document.body.classList.add('player-open')}
+
+$('#heroListen').addEventListener('click',function(){openPlayer();speakChapter(0)});
+listenBtn.addEventListener('click',function(){
+  if(player.classList.contains('show')&&!player.classList.contains('min')){
+    if(playing){playing=false;if(hasSpeech)speechSynthesis.pause();updatePlayerUI()}
+    else{
+      if(hasSpeech&&speechSynthesis.paused){playing=true;speechSynthesis.resume();updatePlayerUI()}
+      else speakChapter(cur);
+    }
+  }else{openPlayer();speakChapter(cur)}
+});
+plPlay.addEventListener('click',function(){
+  if(playing){playing=false;if(hasSpeech)speechSynthesis.pause();updatePlayerUI()}
+  else{
+    if(hasSpeech&&speechSynthesis.paused){playing=true;speechSynthesis.resume();updatePlayerUI()}
+    else speakChapter(cur);
+  }
+});
+$('#plPrev').addEventListener('click',function(){openPlayer();speakChapter(cur-1)});
+$('#plNext').addEventListener('click',function(){openPlayer();speakChapter(cur+1)});
+$$('.pl-rate button').forEach(function(b){
+  b.addEventListener('click',function(){
+    rate=parseFloat(b.dataset.r);
+    $$('.pl-rate button').forEach(function(x){x.classList.remove('on')});
+    b.classList.add('on');
+    if(playing)speakChapter(cur,true);
+  });
+});
+plFollow.addEventListener('change',function(){follow=plFollow.checked});
+$('#plMin').addEventListener('click',function(){player.classList.add('min');document.body.classList.remove('player-open')});
+$('#plFab').addEventListener('click',function(){openPlayer()});
+
+$$('.lchip').forEach(function(ch){
+  ch.addEventListener('click',function(){openPlayer();speakChapter(+ch.dataset.ch)});
+});
+
+addEventListener('beforeunload',function(){if(hasSpeech)speechSynthesis.cancel()});
+updatePlayerUI();
+})();
+</script>
+</body>
+</html>
